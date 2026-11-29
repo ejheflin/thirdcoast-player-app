@@ -1028,6 +1028,24 @@
       ]
     },
     {
+      "activityId": 14205755,
+      "date": "2026-11-09",
+      "teams": [
+        {
+          "teamId": 8171251,
+          "teamName": "6. Ellie B. and Matt G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8160252,
+          "teamName": "7. Kim M. and Travis B.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
       "activityId": 14205765,
       "date": "2026-11-16",
       "teams": [
@@ -1172,6 +1190,42 @@
       ]
     },
     {
+      "activityId": 14205761,
+      "date": "2026-11-16",
+      "teams": [
+        {
+          "teamId": 8148569,
+          "teamName": "2. Holli D. and Dan L.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8171251,
+          "teamName": "6. Ellie B. and Matt G.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14205763,
+      "date": "2026-11-16",
+      "teams": [
+        {
+          "teamId": 8171251,
+          "teamName": "6. Ellie B. and Matt G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8182699,
+          "teamName": "9. Vanessa M. and Miguel M.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
       "activityId": 14205775,
       "date": "2026-11-23",
       "teams": [
@@ -1276,6 +1330,42 @@
           "teamName": "8. Jenny S. and Nate G.",
           "result": "draw",
           "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14205772,
+      "date": "2026-11-23",
+      "teams": [
+        {
+          "teamId": 8171251,
+          "teamName": "6. Ellie B. and Matt G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8160252,
+          "teamName": "7. Kim M. and Travis B.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14205773,
+      "date": "2026-11-23",
+      "teams": [
+        {
+          "teamId": 8171251,
+          "teamName": "6. Ellie B. and Matt G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8190694,
+          "teamName": "10. Lauren V. and Hector T.",
+          "result": "loss",
+          "score": 0
         }
       ]
     }

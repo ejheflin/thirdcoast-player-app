@@ -14,26 +14,36 @@
     },
     {
       "position": 2,
+      "teamId": 8171251,
+      "teamName": "6. Ellie B. and Matt G.",
+      "gamesPlayed": 16,
+      "wins": 11,
+      "losses": 1,
+      "ties": 4,
+      "points": 26
+    },
+    {
+      "position": 3,
       "teamId": 8160252,
       "teamName": "7. Kim M. and Travis B.",
-      "gamesPlayed": 14,
+      "gamesPlayed": 16,
       "wins": 8,
-      "losses": 2,
+      "losses": 4,
       "ties": 4,
       "points": 20
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 8148569,
       "teamName": "2. Holli D. and Dan L.",
-      "gamesPlayed": 15,
+      "gamesPlayed": 16,
       "wins": 7,
-      "losses": 2,
+      "losses": 3,
       "ties": 6,
       "points": 20
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 8148865,
       "teamName": "4. Jodie N. and Joel G.",
       "gamesPlayed": 16,
@@ -43,7 +53,7 @@
       "points": 18
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 8170440,
       "teamName": "8. Jenny S. and Nate G.",
       "gamesPlayed": 15,
@@ -51,16 +61,6 @@
       "losses": 3,
       "ties": 6,
       "points": 18
-    },
-    {
-      "position": 6,
-      "teamId": 8171251,
-      "teamName": "6. Ellie B. and Matt G.",
-      "gamesPlayed": 11,
-      "wins": 6,
-      "losses": 1,
-      "ties": 4,
-      "points": 16
     },
     {
       "position": 7,
@@ -76,9 +76,9 @@
       "position": 8,
       "teamId": 8190694,
       "teamName": "10. Lauren V. and Hector T.",
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "wins": 2,
-      "losses": 7,
+      "losses": 8,
       "ties": 5,
       "points": 9
     },
@@ -86,9 +86,9 @@
       "position": 9,
       "teamId": 8182699,
       "teamName": "9. Vanessa M. and Miguel M.",
-      "gamesPlayed": 13,
+      "gamesPlayed": 14,
       "wins": 0,
-      "losses": 12,
+      "losses": 13,
       "ties": 1,
       "points": 1
     },
