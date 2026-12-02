@@ -22,6 +22,12 @@
       "isCaptain": true
     },
     {
+      "userId": 14759020,
+      "firstName": "Michael",
+      "lastInitial": "G.",
+      "isCaptain": false
+    },
+    {
       "userId": 14862112,
       "firstName": "Sukumar",
       "lastInitial": "R.",

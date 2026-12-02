@@ -32,6 +32,12 @@
       "firstName": "Matthew",
       "lastInitial": "V.",
       "isCaptain": false
+    },
+    {
+      "userId": 41062593,
+      "firstName": "Jordan",
+      "lastInitial": "W.",
+      "isCaptain": false
     }
   ]
 }

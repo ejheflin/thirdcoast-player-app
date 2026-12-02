@@ -110,6 +110,12 @@
       "teamId": 8240542,
       "teamName": "4. Michael G. and Daniel A.",
       "isCaptain": true
+    },
+    {
+      "programId": 5148512,
+      "teamId": 8159128,
+      "teamName": "6. Twin Peaks (Dan F.)",
+      "isCaptain": false
     }
   ]
 }
