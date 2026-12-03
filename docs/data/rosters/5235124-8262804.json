@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8262804,
+  "teamName": "10. Vanessa S. and Rudy D.",
+  "players": [
+    {
+      "userId": 16184074,
+      "firstName": "Jesus",
+      "lastInitial": "D.",
+      "isCaptain": true
+    },
+    {
+      "userId": 47164644,
+      "firstName": "Vanessa",
+      "lastInitial": "S.",
+      "isCaptain": false
+    }
+  ]
+}

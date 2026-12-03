@@ -212,6 +212,12 @@
       "teamId": 8240909,
       "teamName": "3. Eric W. and Brandon W.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8271430,
+      "teamName": "4. Elaine L. and Eric W.",
+      "isCaptain": false
     }
   ]
 }

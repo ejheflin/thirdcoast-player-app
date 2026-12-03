@@ -3,8 +3,208 @@ VERSION:2.0
 PRODID:-//Third Coast//Player App//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Third Coast — Volleyball
+X-WR-CALNAME:Third Coast — Avery
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:14711395-22232572@thirdcoast
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T003000Z
+DTEND:20261204T013000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Injured Reserve!!
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82668
+ 49&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14711398-22232572@thirdcoast
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T013000Z
+DTEND:20261204T023000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Notorious D.I.G.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82814
+ 15&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713155-22232572@thirdcoast
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T023000Z
+DTEND:20261204T033000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Elaine L. and Eric W.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 6 · Thursday Coed 2s AA Mini League\nteam.html?team=8271
+ 430&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14713158-22232572@thirdcoast
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T033000Z
+DTEND:20261204T043000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Viktoriya I. and John S.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 7 · Thursday Coed 2s AA Mini League\nteam.html?team=8261
+ 091&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14713159-22232572@thirdcoast
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T003000Z
+DTEND:20261211T013000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Shelby L. and Michael A.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 6 · Thursday Coed 2s AA Mini League\nteam.html?team=8270
+ 161&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14713164-22232572@thirdcoast
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T013000Z
+DTEND:20261211T023000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Molly J. and Phil A.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Thursday Coed 2s AA Mini League\nteam.html?team=8269
+ 622&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711407-22232572@thirdcoast
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T023000Z
+DTEND:20261211T033000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Sandy Patch Kids
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82723
+ 92&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14711409-22232572@thirdcoast
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T033000Z
+DTEND:20261211T043000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Positivity
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82770
+ 66&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713169-22232572@thirdcoast
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T003000Z
+DTEND:20261218T013000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Ali M. and Andrew B.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 6 · Thursday Coed 2s AA Mini League\nteam.html?team=8262
+ 261&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14713174-22232572@thirdcoast
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T013000Z
+DTEND:20261218T023000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Tiffany S. and Carson S.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Thursday Coed 2s AA Mini League\nteam.html?team=8271
+ 553&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711416-22232572@thirdcoast
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T023000Z
+DTEND:20261218T033000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Ho Ho Hold My Beer
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82615
+ 16&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14711417-22232572@thirdcoast
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T033000Z
+DTEND:20261218T043000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs The Noel-It-Alls
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82613
+ 32&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713186-22232572@thirdcoast
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T023000Z
+DTEND:20270108T033000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Kaegan W. and Jon N.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 7 · Thursday Coed 2s AA Mini League\nteam.html?team=8275
+ 639&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711424-22232572@thirdcoast
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T023000Z
+DTEND:20270108T033000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Injured Reserve!!
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82668
+ 49&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713187-22232572@thirdcoast
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T033000Z
+DTEND:20270108T043000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Danielle F. and Jeff S.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 6 · Thursday Coed 2s AA Mini League\nteam.html?team=8269
+ 699&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711425-22232572@thirdcoast
+DTSTAMP:20270108T000000Z
+DTSTART:20270108T033000Z
+DTEND:20270108T043000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Notorious D.I.G.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82814
+ 15&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713190-22232572@thirdcoast
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T003000Z
+DTEND:20270115T013000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Tiffany S. and Carson S.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 7 · Thursday Coed 2s AA Mini League\nteam.html?team=8271
+ 553&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711428-22232572@thirdcoast
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T003000Z
+DTEND:20270115T013000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Just The Tips
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82809
+ 05&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14713193-22232572@thirdcoast
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T023000Z
+SUMMARY:Thursday Coed 2s AA Mini League — vs Jo P. and Bill S.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 7 · Thursday Coed 2s AA Mini League\nteam.html?team=8268
+ 970&program=5235137
+END:VEVENT
+BEGIN:VEVENT
+UID:14711430-22232572@thirdcoast
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T013000Z
+DTEND:20270115T023000Z
+SUMMARY:Thursday Coed 4s B Mini League — vs Positivity
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82770
+ 66&program=5235146
+END:VEVENT
 END:VCALENDAR

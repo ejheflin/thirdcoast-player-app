@@ -8,6 +8,12 @@
       "teamId": 8186968,
       "teamName": "2. Annie J. and Anna C.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8277066,
+      "teamName": "6. Positivity (Donald P.)",
+      "isCaptain": false
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "programId": 5235146,
+  "teamId": 8280905,
+  "teamName": "4. Just The Tips (Allyson D.)",
+  "players": [
+    {
+      "userId": 59365687,
+      "firstName": "Mason",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59365089,
+      "firstName": "Daniel",
+      "lastInitial": "B.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59364909,
+      "firstName": "Allyson",
+      "lastInitial": "D.",
+      "isCaptain": true
+    },
+    {
+      "userId": 59376868,
+      "firstName": "Yamilet",
+      "lastInitial": "F.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59365067,
+      "firstName": "Mason",
+      "lastInitial": "M.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59366138,
+      "firstName": "LeighAnn",
+      "lastInitial": "P.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "programId": 5235146,
+  "teams": {
+    "8261332": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8261332,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "8. The Noel-It-Alls (Sarah F.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 1,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8261516": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8261516,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 2,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8263514": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8263514,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "1. Charlie’s Angels (Jason O.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 3,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8266849": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8266849,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "3. Injured Reserve!! (Joe R.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 4,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8272392": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8272392,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "7. Sandy Patch Kids (Curtis J.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 5,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8277066": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8277066,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "6. Positivity (Donald P.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 6,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8280905": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8280905,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 7,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8281415": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235146,
+          "teamId": 8281415,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teamName": "5. Notorious D.I.G. (Lexi A.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 8,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

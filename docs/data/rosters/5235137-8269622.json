@@ -1,0 +1,19 @@
+{
+  "programId": 5235137,
+  "teamId": 8269622,
+  "teamName": "8. Molly J. and Phil A.",
+  "players": [
+    {
+      "userId": 29624799,
+      "firstName": "Philip",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 35155099,
+      "firstName": "Molly",
+      "lastInitial": "J.",
+      "isCaptain": true
+    }
+  ]
+}

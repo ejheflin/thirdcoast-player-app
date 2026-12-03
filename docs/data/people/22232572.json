@@ -20,6 +20,18 @@
       "teamId": 8143230,
       "teamName": "3. Charlies Angels (Jason O.)",
       "isCaptain": false
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8275577,
+      "teamName": "6. Avery E. and Clayton B.",
+      "isCaptain": false
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8263514,
+      "teamName": "1. Charlie’s Angels (Jason O.)",
+      "isCaptain": false
     }
   ]
 }

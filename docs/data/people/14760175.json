@@ -56,6 +56,12 @@
       "teamId": 8178846,
       "teamName": "7. Mili V. and Tiffany S.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8271553,
+      "teamName": "9. Tiffany S. and Carson S.",
+      "isCaptain": true
     }
   ]
 }

@@ -1,11 +1,18 @@
 {
   "userId": 54689724,
   "firstName": "Jackson",
+  "lastInitial": "C.",
   "appearances": [
     {
       "programId": 4756152,
       "teamId": 7612716,
       "teamName": "10. Third Wheel (Kim C.)",
+      "isCaptain": false
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8263514,
+      "teamName": "1. Charlie’s Angels (Jason O.)",
       "isCaptain": false
     }
   ]

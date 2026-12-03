@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8276462,
+  "teamName": "4. Madison P. and Kumar R.",
+  "players": [
+    {
+      "userId": 54319380,
+      "firstName": "Madison",
+      "lastInitial": "P.",
+      "isCaptain": false
+    },
+    {
+      "userId": 14862112,
+      "firstName": "Sukumar",
+      "lastInitial": "R.",
+      "isCaptain": true
+    }
+  ]
+}

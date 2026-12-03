@@ -122,6 +122,12 @@
       "teamId": 6553478,
       "teamName": "9. Blue Balls (Alex L.)",
       "isCaptain": false
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8261091,
+      "teamName": "10. Viktoriya I. and John S.",
+      "isCaptain": true
     }
   ]
 }

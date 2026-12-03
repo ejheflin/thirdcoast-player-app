@@ -1,0 +1,215 @@
+{
+  "programId": 5235137,
+  "teams": {
+    "8261091": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8261091,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "10. Viktoriya I. and John S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 1,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8262261": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8262261,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "2. Ali M. and Andrew B.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 2,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8268970": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8268970,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "5. Jo P. and Bill S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 3,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8269622": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8269622,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "8. Molly J. and Phil A.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 4,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8269699": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8269699,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "3. Danielle F. and Jeff S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 5,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8270161": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8270161,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "1. Shelby L. and Michael A.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 6,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8271430": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8271430,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "4. Elaine L. and Eric W.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 7,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8271553": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8271553,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "9. Tiffany S. and Carson S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 8,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8275577": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8275577,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "6. Avery E. and Clayton B.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 9,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8275639": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235137,
+          "teamId": 8275639,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teamName": "7. Kaegan W. and Jon N.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 10,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

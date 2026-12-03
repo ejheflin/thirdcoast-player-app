@@ -212,6 +212,12 @@
       "teamId": 6549019,
       "teamName": "6. Hakuna Matata (Aatir A.)",
       "isCaptain": true
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8261516,
+      "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+      "isCaptain": false
     }
   ]
 }

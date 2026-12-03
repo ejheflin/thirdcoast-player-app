@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-10",
+  "slots": [
+    {
+      "time": "18:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8271682,
+              "teamName": "8. Sarah U. and Ben S."
+            },
+            {
+              "teamId": 8262804,
+              "teamName": "10. Vanessa S. and Rudy D."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8275478,
+              "teamName": "1. Michelle C. and Josman R."
+            },
+            {
+              "teamId": 8271604,
+              "teamName": "6. Mili V. and Isa T."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8264710,
+              "teamName": "3. Kylee G. and Jacob W."
+            },
+            {
+              "teamId": 8276462,
+              "teamName": "4. Madison P. and Kumar R."
+            }
+          ]
+        },
+        {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8261516,
+              "teamName": "2. Ho Ho Hold My Beer (Annie H.)"
+            },
+            {
+              "teamId": 8266849,
+              "teamName": "3. Injured Reserve!! (Joe R.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8281415,
+              "teamName": "5. Notorious D.I.G. (Lexi A.)"
+            },
+            {
+              "teamId": 8261332,
+              "teamName": "8. The Noel-It-Alls (Sarah F.)"
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8270161,
+              "teamName": "1. Shelby L. and Michael A."
+            },
+            {
+              "teamId": 8275577,
+              "teamName": "6. Avery E. and Clayton B."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8269699,
+              "teamName": "3. Danielle F. and Jeff S."
+            },
+            {
+              "teamId": 8271430,
+              "teamName": "4. Elaine L. and Eric W."
+            }
+          ]
+        },
+        {
+          "court": 8,
+          "courtName": "Court 8",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8269622,
+              "teamName": "8. Molly J. and Phil A."
+            },
+            {
+              "teamId": 8261091,
+              "teamName": "10. Viktoriya I. and John S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8271604,
+              "teamName": "6. Mili V. and Isa T."
+            },
+            {
+              "teamId": 8271682,
+              "teamName": "8. Sarah U. and Ben S."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8275478,
+              "teamName": "1. Michelle C. and Josman R."
+            },
+            {
+              "teamId": 8264710,
+              "teamName": "3. Kylee G. and Jacob W."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8276462,
+              "teamName": "4. Madison P. and Kumar R."
+            },
+            {
+              "teamId": 8262804,
+              "teamName": "10. Vanessa S. and Rudy D."
+            }
+          ]
+        },
+        {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8266849,
+              "teamName": "3. Injured Reserve!! (Joe R.)"
+            },
+            {
+              "teamId": 8261332,
+              "teamName": "8. The Noel-It-Alls (Sarah F.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8261516,
+              "teamName": "2. Ho Ho Hold My Beer (Annie H.)"
+            },
+            {
+              "teamId": 8281415,
+              "teamName": "5. Notorious D.I.G. (Lexi A.)"
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8270161,
+              "teamName": "1. Shelby L. and Michael A."
+            },
+            {
+              "teamId": 8269699,
+              "teamName": "3. Danielle F. and Jeff S."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8271430,
+              "teamName": "4. Elaine L. and Eric W."
+            },
+            {
+              "teamId": 8261091,
+              "teamName": "10. Viktoriya I. and John S."
+            }
+          ]
+        },
+        {
+          "court": 8,
+          "courtName": "Court 8",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8275577,
+              "teamName": "6. Avery E. and Clayton B."
+            },
+            {
+              "teamId": 8269622,
+              "teamName": "8. Molly J. and Phil A."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "courts": [
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8276633,
+              "teamName": "2. Holli D. and Matt G."
+            },
+            {
+              "teamId": 8269754,
+              "teamName": "7. Sarah D. and Matt B."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8261226,
+              "teamName": "5. Mary K. and Dane R."
+            },
+            {
+              "teamId": 8271011,
+              "teamName": "9. Taylor B. and Luigi H."
+            }
+          ]
+        },
+        {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8263514,
+              "teamName": "1. Charlie’s Angels (Jason O.)"
+            },
+            {
+              "teamId": 8272392,
+              "teamName": "7. Sandy Patch Kids (Curtis J.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8280905,
+              "teamName": "4. Just The Tips (Allyson D.)"
+            },
+            {
+              "teamId": 8277066,
+              "teamName": "6. Positivity (Donald P.)"
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8262261,
+              "teamName": "2. Ali M. and Andrew B."
+            },
+            {
+              "teamId": 8275639,
+              "teamName": "7. Kaegan W. and Jon N."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8268970,
+              "teamName": "5. Jo P. and Bill S."
+            },
+            {
+              "teamId": 8271553,
+              "teamName": "9. Tiffany S. and Carson S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "21:30",
+      "courts": [
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8276633,
+              "teamName": "2. Holli D. and Matt G."
+            },
+            {
+              "teamId": 8261226,
+              "teamName": "5. Mary K. and Dane R."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235124,
+          "programName": "Thursday Coed 2s A Mini League",
+          "teams": [
+            {
+              "teamId": 8269754,
+              "teamName": "7. Sarah D. and Matt B."
+            },
+            {
+              "teamId": 8271011,
+              "teamName": "9. Taylor B. and Luigi H."
+            }
+          ]
+        },
+        {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8263514,
+              "teamName": "1. Charlie’s Angels (Jason O.)"
+            },
+            {
+              "teamId": 8277066,
+              "teamName": "6. Positivity (Donald P.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235146,
+          "programName": "Thursday Coed 4s B Mini League",
+          "teams": [
+            {
+              "teamId": 8280905,
+              "teamName": "4. Just The Tips (Allyson D.)"
+            },
+            {
+              "teamId": 8272392,
+              "teamName": "7. Sandy Patch Kids (Curtis J.)"
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8262261,
+              "teamName": "2. Ali M. and Andrew B."
+            },
+            {
+              "teamId": 8268970,
+              "teamName": "5. Jo P. and Bill S."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235137,
+          "programName": "Thursday Coed 2s AA Mini League",
+          "teams": [
+            {
+              "teamId": 8275639,
+              "teamName": "7. Kaegan W. and Jon N."
+            },
+            {
+              "teamId": 8271553,
+              "teamName": "9. Tiffany S. and Carson S."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -50,6 +50,12 @@
       "teamId": 8190678,
       "teamName": "10. Free Agent 2",
       "isCaptain": false
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8261332,
+      "teamName": "8. The Noel-It-Alls (Sarah F.)",
+      "isCaptain": true
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8271682,
+  "teamName": "8. Sarah U. and Ben S.",
+  "players": [
+    {
+      "userId": 59368878,
+      "firstName": "Benjamin",
+      "lastInitial": "S.",
+      "isCaptain": false
+    },
+    {
+      "userId": 45906751,
+      "firstName": "Sarah",
+      "lastInitial": "U.",
+      "isCaptain": true
+    }
+  ]
+}

@@ -98,6 +98,12 @@
       "teamId": 6550639,
       "teamName": "4. Notorious DIG (Connor D.)",
       "isCaptain": true
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8281415,
+      "teamName": "5. Notorious D.I.G. (Lexi A.)",
+      "isCaptain": false
     }
   ]
 }

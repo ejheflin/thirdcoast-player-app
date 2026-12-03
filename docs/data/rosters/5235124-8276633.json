@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8276633,
+  "teamName": "2. Holli D. and Matt G.",
+  "players": [
+    {
+      "userId": 45248311,
+      "firstName": "Holli",
+      "lastInitial": "D.",
+      "isCaptain": false
+    },
+    {
+      "userId": 37927784,
+      "firstName": "Matt",
+      "lastInitial": "G.",
+      "isCaptain": true
+    }
+  ]
+}

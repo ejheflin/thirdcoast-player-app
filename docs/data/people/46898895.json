@@ -128,6 +128,12 @@
       "teamId": 7445112,
       "teamName": "9. Jason O. and Clayton B.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8275577,
+      "teamName": "6. Avery E. and Clayton B.",
+      "isCaptain": true
     }
   ]
 }

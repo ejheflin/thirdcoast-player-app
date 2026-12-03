@@ -38,6 +38,12 @@
       "teamId": 8178846,
       "teamName": "7. Mili V. and Tiffany S.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235124,
+      "teamId": 8271604,
+      "teamName": "6. Mili V. and Isa T.",
+      "isCaptain": false
     }
   ]
 }

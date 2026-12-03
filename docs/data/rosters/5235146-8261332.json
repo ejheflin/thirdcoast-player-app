@@ -1,0 +1,37 @@
+{
+  "programId": 5235146,
+  "teamId": 8261332,
+  "teamName": "8. The Noel-It-Alls (Sarah F.)",
+  "players": [
+    {
+      "userId": 53615950,
+      "firstName": "Sarah",
+      "lastInitial": "F.",
+      "isCaptain": true
+    },
+    {
+      "userId": 58527656,
+      "firstName": "Payden",
+      "lastInitial": "H.",
+      "isCaptain": false
+    },
+    {
+      "userId": 56677110,
+      "firstName": "Danny",
+      "lastInitial": "L.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58527736,
+      "firstName": "Bill",
+      "lastInitial": "N.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58528101,
+      "firstName": "Zen",
+      "lastInitial": "Y.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -47,63 +47,177 @@
       "Wednesday Mens 2s AA Mini League",
       null,
       "LIVE"
-    ],
-    [
-      5172413,
-      "Monday Womens 2s Pop Up",
-      null,
-      "LIVE"
-    ],
-    [
-      5154234,
-      "Monday Coed 2s BB",
-      null,
-      "LIVE"
-    ],
-    [
-      5154233,
-      "Monday Coed 2s B",
-      null,
-      "LIVE"
-    ],
-    [
-      5154231,
-      "Monday Coed 3s B",
-      null,
-      "LIVE"
-    ],
-    [
-      5148518,
-      "Tuesday Womens 2s A",
-      null,
-      "LIVE"
-    ],
-    [
-      5148515,
-      "Tuesday Coed 4s Upper Rec",
-      null,
-      "LIVE"
-    ],
-    [
-      5148512,
-      "Tuesday Coed 4s BB",
-      null,
-      "LIVE"
-    ],
-    [
-      5148510,
-      "Tuesday Coed 4s B",
-      null,
-      "LIVE"
-    ],
-    [
-      5148506,
-      "Tuesday Coed 4s A",
-      null,
-      "LIVE"
     ]
   ],
   "teams": [
+    [
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
+      1
+    ],
+    [
+      4,
+      8261516,
+      "2. Ho Ho Hold My Beer (Annie H.)",
+      1
+    ],
+    [
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
+      1
+    ],
+    [
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
+      1
+    ],
+    [
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
+      1
+    ],
+    [
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
+      1
+    ],
+    [
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      4,
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
+      1
+    ],
+    [
+      5,
+      8261091,
+      "10. Viktoriya I. and John S.",
+      1
+    ],
+    [
+      5,
+      8262261,
+      "2. Ali M. and Andrew B.",
+      1
+    ],
+    [
+      5,
+      8268970,
+      "5. Jo P. and Bill S.",
+      1
+    ],
+    [
+      5,
+      8269622,
+      "8. Molly J. and Phil A.",
+      1
+    ],
+    [
+      5,
+      8269699,
+      "3. Danielle F. and Jeff S.",
+      1
+    ],
+    [
+      5,
+      8270161,
+      "1. Shelby L. and Michael A.",
+      1
+    ],
+    [
+      5,
+      8271430,
+      "4. Elaine L. and Eric W.",
+      1
+    ],
+    [
+      5,
+      8271553,
+      "9. Tiffany S. and Carson S.",
+      1
+    ],
+    [
+      5,
+      8275577,
+      "6. Avery E. and Clayton B.",
+      1
+    ],
+    [
+      5,
+      8275639,
+      "7. Kaegan W. and Jon N.",
+      1
+    ],
+    [
+      6,
+      8261226,
+      "5. Mary K. and Dane R.",
+      1
+    ],
+    [
+      6,
+      8262804,
+      "10. Vanessa S. and Rudy D.",
+      1
+    ],
+    [
+      6,
+      8264710,
+      "3. Kylee G. and Jacob W.",
+      1
+    ],
+    [
+      6,
+      8269754,
+      "7. Sarah D. and Matt B.",
+      1
+    ],
+    [
+      6,
+      8271011,
+      "9. Taylor B. and Luigi H.",
+      1
+    ],
+    [
+      6,
+      8271604,
+      "6. Mili V. and Isa T.",
+      1
+    ],
+    [
+      6,
+      8271682,
+      "8. Sarah U. and Ben S.",
+      1
+    ],
+    [
+      6,
+      8275478,
+      "1. Michelle C. and Josman R.",
+      1
+    ],
+    [
+      6,
+      8276462,
+      "4. Madison P. and Kumar R.",
+      1
+    ],
+    [
+      6,
+      8276633,
+      "2. Holli D. and Matt G.",
+      1
+    ],
     [
       7,
       8240542,
@@ -175,763 +289,79 @@
       8245676,
       "5. Blake C. and Leo Y.",
       1
-    ],
-    [
-      8,
-      8179406,
-      "5. Doria O. and Anna S.",
-      1
-    ],
-    [
-      8,
-      8178867,
-      "4. Fran R. and Kat H.",
-      1
-    ],
-    [
-      8,
-      8178846,
-      "7. Mili V. and Tiffany S.",
-      1
-    ],
-    [
-      8,
-      8178840,
-      "10. Julia V. and Beth B.",
-      1
-    ],
-    [
-      8,
-      8185977,
-      "9. Gabby T. and Mikah M.",
-      1
-    ],
-    [
-      8,
-      8179782,
-      "8. Cat H. and Deanna V.",
-      1
-    ],
-    [
-      8,
-      8179595,
-      "1. Brooke F. and Angel H.",
-      1
-    ],
-    [
-      8,
-      8191327,
-      "6. Annie H. and Jordan W.",
-      1
-    ],
-    [
-      8,
-      8186968,
-      "2. Annie J. and Anna C.",
-      1
-    ],
-    [
-      8,
-      8179958,
-      "3. Denise H. and Kim S.",
-      1
-    ],
-    [
-      9,
-      8173044,
-      "7. Kaegan W. and Jon N.",
-      1
-    ],
-    [
-      9,
-      8173157,
-      "5. Emily R. and Dreco S.",
-      1
-    ],
-    [
-      9,
-      8152686,
-      "2. Sydney Z. and Manny A.",
-      1
-    ],
-    [
-      9,
-      8148910,
-      "6. Caroline J. and Mark J.",
-      1
-    ],
-    [
-      9,
-      8153805,
-      "1. Sarah U. and Logan C.",
-      1
-    ],
-    [
-      9,
-      8161071,
-      "3. Taylor P. and Carson S.",
-      1
-    ],
-    [
-      9,
-      8156793,
-      "4. Liz C. and Josman R.",
-      1
-    ],
-    [
-      9,
-      8159552,
-      "8. Helen L. and George C.",
-      1
-    ],
-    [
-      10,
-      8148465,
-      "1. Olivia E. and Jason O.",
-      1
-    ],
-    [
-      10,
-      8171251,
-      "6. Ellie B. and Matt G.",
-      1
-    ],
-    [
-      10,
-      8160252,
-      "7. Kim M. and Travis B.",
-      1
-    ],
-    [
-      10,
-      8148569,
-      "2. Holli D. and Dan L.",
-      1
-    ],
-    [
-      10,
-      8148865,
-      "4. Jodie N. and Joel G.",
-      1
-    ],
-    [
-      10,
-      8170440,
-      "8. Jenny S. and Nate G.",
-      1
-    ],
-    [
-      10,
-      8159362,
-      "5. Joann L. and Jacob W.",
-      1
-    ],
-    [
-      10,
-      8190694,
-      "10. Lauren V. and Hector T.",
-      1
-    ],
-    [
-      10,
-      8182699,
-      "9. Vanessa M. and Miguel M.",
-      1
-    ],
-    [
-      10,
-      8176028,
-      "3. Sue L. and David N.",
-      1
-    ],
-    [
-      11,
-      8148416,
-      "9. May the Spike Be With You (Ash C.)",
-      1
-    ],
-    [
-      11,
-      8158925,
-      "3. Respect Your Elders (Heather B.)",
-      1
-    ],
-    [
-      11,
-      8172362,
-      "5. Tri-Angels (Johnny P.)",
-      1
-    ],
-    [
-      11,
-      8153216,
-      "2. Volley Llamas (Jamie D.)",
-      1
-    ],
-    [
-      11,
-      8160698,
-      "6. Settin Pretty (Elizabeth A.)",
-      1
-    ],
-    [
-      11,
-      8179731,
-      "8. Third Wheel Energy (Isa T.)",
-      1
-    ],
-    [
-      11,
-      8190678,
-      "10. Free Agents (Jason T.)",
-      1
-    ],
-    [
-      11,
-      8175870,
-      "4. No Faith (Donald P.)",
-      1
-    ],
-    [
-      11,
-      8173279,
-      "7. Sandy Cheeks (Mica R.)",
-      1
-    ],
-    [
-      11,
-      8181763,
-      "1. Gold Diggers (Gabriela C.)",
-      1
-    ],
-    [
-      12,
-      8148743,
-      "1. Olivia J. and Emily S.",
-      1
-    ],
-    [
-      12,
-      8150354,
-      "4. Yanni S. and Ali. M.",
-      1
-    ],
-    [
-      12,
-      8143348,
-      "3. Brittney G. and Lindsay K.",
-      1
-    ],
-    [
-      12,
-      8138562,
-      "7. Sarah S. and Jo P.",
-      1
-    ],
-    [
-      12,
-      8139645,
-      "8. Molly J. and Nicole B.",
-      1
-    ],
-    [
-      12,
-      8161616,
-      "5. Juliana T. and Lauren W.",
-      1
-    ],
-    [
-      12,
-      8150634,
-      "6. Tina O. and Elaine L.",
-      1
-    ],
-    [
-      12,
-      8156795,
-      "9. Liz C. and Madison P.",
-      1
-    ],
-    [
-      12,
-      8167966,
-      "10. Kat H. and Julia V.",
-      1
-    ],
-    [
-      12,
-      8150898,
-      "2. Erika P. and Becca W.",
-      1
-    ],
-    [
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      13,
-      8159435,
-      "10. 50/50 (Oscar G.)",
-      1
-    ],
-    [
-      13,
-      8148907,
-      "11. What Court Are We On (Bear S.)",
-      1
-    ],
-    [
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
-      1
-    ],
-    [
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
-      1
-    ],
-    [
-      13,
-      8137762,
-      "4. Notorious DIG (Connor D.)",
-      1
-    ],
-    [
-      13,
-      8155575,
-      "6. Save a Horse, Dig a Volleyball (Sarah F.)",
-      1
-    ],
-    [
-      13,
-      8150563,
-      "7. The Thurmanators (David Z.)",
-      1
-    ],
-    [
-      13,
-      8138261,
-      "2. Bump, Set, Dammit! (Michael G.)",
-      1
-    ],
-    [
-      13,
-      8169638,
-      "12. Bump Buddies (Mitch L.)",
-      1
-    ],
-    [
-      13,
-      8137775,
-      "5. Sets Pistols (Christina Z.)",
-      1
-    ],
-    [
-      13,
-      8147602,
-      "8. Unprotected Sets (Catalina P.)",
-      1
-    ],
-    [
-      14,
-      8154126,
-      "7. Bongos (Joseph M.)",
-      1
-    ],
-    [
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
-      1
-    ],
-    [
-      14,
-      8159128,
-      "6. Twin Peaks (Dan F.)",
-      1
-    ],
-    [
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      14,
-      8148853,
-      "1. Beach Bunnies (Jimmy R.)",
-      1
-    ],
-    [
-      14,
-      8160228,
-      "3. 3 OGs and Bae (Johnny W.)",
-      1
-    ],
-    [
-      14,
-      8165690,
-      "8. Net Ninjas (Ali F.)",
-      1
-    ],
-    [
-      14,
-      8137254,
-      "4. Milk (Sean M.)",
-      1
-    ],
-    [
-      15,
-      8135728,
-      "6. Volley Llamas (Daphne D.)",
-      1
-    ],
-    [
-      15,
-      8136555,
-      "3. The Empire Spikes Back (Ash C.)",
-      1
-    ],
-    [
-      15,
-      8146380,
-      "9. Holy Balls (Jacob Y.)",
-      1
-    ],
-    [
-      15,
-      8159903,
-      "8. Gold Diggerz (JT N.)",
-      1
-    ],
-    [
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
-      1
-    ],
-    [
-      15,
-      8153555,
-      "2. Big Dig Energy (Chad S.)",
-      1
-    ],
-    [
-      15,
-      8164493,
-      "1. Gold Star for Effort (Merilyn V.)",
-      1
-    ],
-    [
-      15,
-      8164233,
-      "10. Carpe Digem (Eric H.)",
-      1
-    ],
-    [
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
-      1
-    ],
-    [
-      15,
-      8162254,
-      "4. The Replacements (Joe R.)",
-      1
-    ],
-    [
-      16,
-      8163816,
-      "7. Holy Blockamole Infinity (Bryan M.)",
-      1
-    ],
-    [
-      16,
-      8148916,
-      "8. Team Jacob (Mark J.)",
-      1
-    ],
-    [
-      16,
-      8163533,
-      "3. Hustle Gang (Calvin D.)",
-      1
-    ],
-    [
-      16,
-      8150721,
-      "1. Carolina Beach Bumpers (Ashton M.)",
-      1
-    ],
-    [
-      16,
-      8163520,
-      "6. Bombaclat! (Aatir A.)",
-      1
-    ],
-    [
-      16,
-      8159639,
-      "5. Vacacioners (Phil M.)",
-      1
-    ],
-    [
-      16,
-      8150950,
-      "2. Not Good at Volleyball Puns (Daniel A.)",
-      1
-    ],
-    [
-      16,
-      8142715,
-      "4. Toodles (Michael L.)",
-      1
     ]
   ],
   "people": [
     [
       14567347,
       "Johnny",
-      14,
-      8160228,
-      "3. 3 OGs and Bae (Johnny W.)",
-      1
-    ],
-    [
-      14578171,
-      "Sarah",
-      12,
-      8138562,
-      "7. Sarah S. and Jo P.",
-      1
-    ],
-    [
-      14582476,
-      "Albert",
-      15,
-      8162254,
-      "4. The Replacements (Joe R.)",
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
       1
     ],
     [
       14584840,
       "Eric",
-      7,
-      8240909,
-      "3. Eric W. and Brandon W.",
+      5,
+      8271430,
+      "4. Elaine L. and Eric W.",
+      2
+    ],
+    [
+      14589721,
+      "Michelle",
+      6,
+      8275478,
+      "1. Michelle C. and Josman R.",
       1
     ],
     [
       14595709,
       "Elaine",
-      12,
-      8150634,
-      "6. Tina O. and Elaine L.",
-      1
-    ],
-    [
-      14605978,
-      "Philip",
-      16,
-      8159639,
-      "5. Vacacioners (Phil M.)",
+      5,
+      8271430,
+      "4. Elaine L. and Eric W.",
       1
     ],
     [
       14608675,
       "Milica",
-      8,
-      8178846,
-      "7. Mili V. and Tiffany S.",
+      6,
+      8271604,
+      "6. Mili V. and Isa T.",
       1
     ],
     [
-      14611279,
-      "Tina",
-      12,
-      8150634,
-      "6. Tina O. and Elaine L.",
-      1
-    ],
-    [
-      14611366,
-      "Daniel",
-      10,
-      8148569,
-      "2. Holli D. and Dan L.",
-      1
-    ],
-    [
-      14641990,
-      "Jamie",
-      11,
-      8153216,
-      "2. Volley Llamas (Jamie D.)",
-      1
-    ],
-    [
-      14645212,
-      "Marc",
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
-      1
-    ],
-    [
-      14645653,
-      "Theresa",
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
+      14645944,
+      "Mathieu",
+      6,
+      8269754,
+      "7. Sarah D. and Matt B.",
       1
     ],
     [
       14646004,
       "isa",
-      11,
-      8179731,
-      "8. Third Wheel Energy (Isa T.)",
-      1
-    ],
-    [
-      14647747,
-      "Jonathan",
-      11,
-      8153216,
-      "2. Volley Llamas (Jamie D.)",
-      1
-    ],
-    [
-      14657086,
-      "Liz",
-      9,
-      8156793,
-      "4. Liz C. and Josman R.",
-      2
-    ],
-    [
-      14657521,
-      "Olivia",
-      12,
-      8148743,
-      "1. Olivia J. and Emily S.",
-      1
-    ],
-    [
-      14658568,
-      "Katelyn",
-      16,
-      8142715,
-      "4. Toodles (Michael L.)",
-      1
-    ],
-    [
-      14662834,
-      "Beth",
-      8,
-      8178840,
-      "10. Julia V. and Beth B.",
-      1
-    ],
-    [
-      14663194,
-      "Jimmy",
-      14,
-      8148853,
-      "1. Beach Bunnies (Jimmy R.)",
-      1
-    ],
-    [
-      14668342,
-      "Erika",
-      12,
-      8150898,
-      "2. Erika P. and Becca W.",
-      1
-    ],
-    [
-      14668864,
-      "Daphne",
-      15,
-      8135728,
-      "6. Volley Llamas (Daphne D.)",
-      1
-    ],
-    [
-      14670136,
-      "Traci",
-      14,
-      8159128,
-      "6. Twin Peaks (Dan F.)",
-      1
-    ],
-    [
-      14672281,
-      "Brian",
-      11,
-      8148416,
-      "9. May the Spike Be With You (Ash C.)",
-      2
-    ],
-    [
-      14672407,
-      "Daniel",
-      14,
-      8159128,
-      "6. Twin Peaks (Dan F.)",
+      6,
+      8271604,
+      "6. Mili V. and Isa T.",
       1
     ],
     [
       14681206,
       "Josman",
-      9,
-      8156793,
-      "4. Liz C. and Josman R.",
-      2
-    ],
-    [
-      14684353,
-      "Heather",
-      11,
-      8158925,
-      "3. Respect Your Elders (Heather B.)",
+      6,
+      8275478,
+      "1. Michelle C. and Josman R.",
       1
     ],
     [
-      14703736,
-      "Jesse",
-      11,
-      8158925,
-      "3. Respect Your Elders (Heather B.)",
-      1
-    ],
-    [
-      14707129,
-      "Emiliano",
-      14,
-      8165690,
-      "8. Net Ninjas (Ali F.)",
-      1
-    ],
-    [
-      14707312,
-      "Jenny",
-      10,
-      8170440,
-      "8. Jenny S. and Nate G.",
-      1
-    ],
-    [
-      14722816,
-      "Nathan",
-      14,
-      8148853,
-      "1. Beach Bunnies (Jimmy R.)",
+      14705833,
+      "Luis",
+      6,
+      8271011,
+      "9. Taylor B. and Luigi H.",
       1
     ],
     [
@@ -940,22 +370,6 @@
       7,
       8243650,
       "6. Rus A. and Ryan S.",
-      1
-    ],
-    [
-      14741917,
-      "Darren",
-      14,
-      8148853,
-      "1. Beach Bunnies (Jimmy R.)",
-      1
-    ],
-    [
-      14752150,
-      "Elizabeth",
-      11,
-      8160698,
-      "6. Settin Pretty (Elizabeth A.)",
       1
     ],
     [
@@ -972,30 +386,14 @@
       7,
       8240542,
       "4. Michael G. and Daniel A.",
-      2
+      1
     ],
     [
       14760175,
       "Tiffany",
-      8,
-      8178846,
-      "7. Mili V. and Tiffany S.",
-      1
-    ],
-    [
-      14770312,
-      "Fran",
-      8,
-      8178867,
-      "4. Fran R. and Kat H.",
-      1
-    ],
-    [
-      14772262,
-      "George",
-      9,
-      8159552,
-      "8. Helen L. and George C.",
+      5,
+      8271553,
+      "9. Tiffany S. and Carson S.",
       1
     ],
     [
@@ -1004,102 +402,30 @@
       7,
       8245343,
       "12. Zach P. and Luke S.",
-      2
-    ],
-    [
-      14798362,
-      "Christian",
-      16,
-      8142715,
-      "4. Toodles (Michael L.)",
-      1
-    ],
-    [
-      14804548,
-      "Michael",
-      16,
-      8142715,
-      "4. Toodles (Michael L.)",
-      1
-    ],
-    [
-      14808136,
-      "Scott",
-      16,
-      8142715,
-      "4. Toodles (Michael L.)",
-      1
-    ],
-    [
-      14817949,
-      "Lindsay",
-      12,
-      8143348,
-      "3. Brittney G. and Lindsay K.",
-      1
-    ],
-    [
-      14820583,
-      "David",
-      11,
-      8160698,
-      "6. Settin Pretty (Elizabeth A.)",
-      1
-    ],
-    [
-      14822965,
-      "Sean",
-      11,
-      8160698,
-      "6. Settin Pretty (Elizabeth A.)",
       1
     ],
     [
       14862112,
       "Sukumar",
-      14,
-      8159128,
-      "6. Twin Peaks (Dan F.)",
+      6,
+      8276462,
+      "4. Madison P. and Kumar R.",
       1
     ],
     [
       14866009,
       "Michael",
-      14,
-      8160228,
-      "3. 3 OGs and Bae (Johnny W.)",
-      1
-    ],
-    [
-      14882443,
-      "Coco",
-      11,
-      8179731,
-      "8. Third Wheel Energy (Isa T.)",
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
       1
     ],
     [
       14915290,
       "Jon",
-      9,
-      8173044,
+      5,
+      8275639,
       "7. Kaegan W. and Jon N.",
-      2
-    ],
-    [
-      14921479,
-      "Brent",
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      14943529,
-      "Samantha",
-      14,
-      8148853,
-      "1. Beach Bunnies (Jimmy R.)",
       1
     ],
     [
@@ -1111,14 +437,6 @@
       1
     ],
     [
-      15223006,
-      "Brandon",
-      15,
-      8153555,
-      "2. Big Dig Energy (Chad S.)",
-      1
-    ],
-    [
       15283918,
       "Daniel",
       7,
@@ -1127,43 +445,27 @@
       1
     ],
     [
-      15314752,
-      "Yanni",
-      12,
-      8150354,
-      "4. Yanni S. and Ali. M.",
+      15557857,
+      "Andrew",
+      5,
+      8262261,
+      "2. Ali M. and Andrew B.",
       1
     ],
     [
-      15489367,
-      "Shanna",
-      14,
-      8160228,
-      "3. 3 OGs and Bae (Johnny W.)",
+      16184074,
+      "Jesus",
+      6,
+      8262804,
+      "10. Vanessa S. and Rudy D.",
       1
     ],
     [
-      16172593,
-      "Luis",
-      16,
-      8148916,
-      "8. Team Jacob (Mark J.)",
-      1
-    ],
-    [
-      16183681,
-      "Nicole",
-      12,
-      8139645,
-      "8. Molly J. and Nicole B.",
-      1
-    ],
-    [
-      16226119,
-      "Travis",
-      10,
-      8160252,
-      "7. Kim M. and Travis B.",
+      16391512,
+      "Curtis",
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
       1
     ],
     [
@@ -1175,116 +477,36 @@
       1
     ],
     [
-      17299156,
-      "Daniel",
-      16,
-      8150950,
-      "2. Not Good at Volleyball Puns (Daniel A.)",
+      18976366,
+      "Taylor",
+      6,
+      8271011,
+      "9. Taylor B. and Luigi H.",
       1
     ],
     [
-      17299171,
-      "Emily",
-      9,
-      8173157,
-      "5. Emily R. and Dreco S.",
-      1
-    ],
-    [
-      17332996,
-      "Leandro",
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
-      1
-    ],
-    [
-      17401432,
-      "Joann",
-      10,
-      8159362,
-      "5. Joann L. and Jacob W.",
-      1
-    ],
-    [
-      18293119,
-      "Calvin",
-      16,
-      8163533,
-      "3. Hustle Gang (Calvin D.)",
-      1
-    ],
-    [
-      18312439,
-      "Joshua",
-      11,
-      8173279,
-      "7. Sandy Cheeks (Mica R.)",
-      1
-    ],
-    [
-      18431188,
-      "Daniel",
-      15,
-      8135728,
-      "6. Volley Llamas (Daphne D.)",
-      1
-    ],
-    [
-      18883024,
-      "Becca",
-      12,
-      8150898,
-      "2. Erika P. and Becca W.",
+      20029030,
+      "Haley",
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
       1
     ],
     [
       21071014,
       "Aatir",
-      16,
-      8163520,
-      "6. Bombaclat! (Aatir A.)",
+      4,
+      8261516,
+      "2. Ho Ho Hold My Beer (Annie H.)",
       1
     ],
     [
-      21101914,
-      "Lauren",
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      21231646,
-      "Ash",
-      11,
-      8148416,
-      "9. May the Spike Be With You (Ash C.)",
+      22232572,
+      "Avery",
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       2
-    ],
-    [
-      22293661,
-      "Ian",
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      22297144,
-      "Caroline",
-      9,
-      8148910,
-      "6. Caroline J. and Mark J.",
-      2
-    ],
-    [
-      22320031,
-      "Eduardo",
-      15,
-      8164493,
-      "1. Gold Star for Effort (Merilyn V.)",
-      1
     ],
     [
       22933984,
@@ -1292,38 +514,6 @@
       7,
       8245448,
       "8. Gary C. and Chris H.",
-      2
-    ],
-    [
-      23555404,
-      "Mark",
-      9,
-      8148910,
-      "6. Caroline J. and Mark J.",
-      2
-    ],
-    [
-      23612125,
-      "Jason",
-      11,
-      8190678,
-      "10. Free Agents (Jason T.)",
-      1
-    ],
-    [
-      23674771,
-      "Bryan",
-      16,
-      8163816,
-      "7. Holy Blockamole Infinity (Bryan M.)",
-      1
-    ],
-    [
-      23944489,
-      "Chad",
-      15,
-      8153555,
-      "2. Big Dig Energy (Chad S.)",
       1
     ],
     [
@@ -1332,30 +522,14 @@
       7,
       8243715,
       "2. Dreco S. and Harrison S.",
-      2
+      1
     ],
     [
       25389682,
       "Joe",
-      15,
-      8162254,
-      "4. The Replacements (Joe R.)",
-      1
-    ],
-    [
-      25729899,
-      "Kim",
-      8,
-      8179958,
-      "3. Denise H. and Kim S.",
-      1
-    ],
-    [
-      27842592,
-      "Greg",
-      11,
-      8190678,
-      "10. Free Agents (Jason T.)",
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
       1
     ],
     [
@@ -1367,155 +541,51 @@
       1
     ],
     [
-      27941982,
-      "Annie",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
-      1
-    ],
-    [
-      27966189,
-      "Parker",
-      14,
-      8137254,
-      "4. Milk (Sean M.)",
-      1
-    ],
-    [
-      29586969,
-      "Matthew",
-      15,
-      8136555,
-      "3. The Empire Spikes Back (Ash C.)",
-      1
-    ],
-    [
-      29603115,
-      "Manny",
-      9,
-      8152686,
-      "2. Sydney Z. and Manny A.",
-      1
-    ],
-    [
       29624799,
       "Philip",
-      16,
-      8163816,
-      "7. Holy Blockamole Infinity (Bryan M.)",
-      1
-    ],
-    [
-      29652405,
-      "Eduardo",
-      15,
-      8162254,
-      "4. The Replacements (Joe R.)",
-      1
-    ],
-    [
-      29703738,
-      "Patrick",
-      14,
-      8137254,
-      "4. Milk (Sean M.)",
-      1
-    ],
-    [
-      29916075,
-      "Kim",
-      10,
-      8160252,
-      "7. Kim M. and Travis B.",
-      1
-    ],
-    [
-      31687011,
-      "Brittney",
-      12,
-      8143348,
-      "3. Brittney G. and Lindsay K.",
-      1
-    ],
-    [
-      31727040,
-      "Andrew",
-      15,
-      8136555,
-      "3. The Empire Spikes Back (Ash C.)",
+      5,
+      8269622,
+      "8. Molly J. and Phil A.",
       1
     ],
     [
       33061706,
       "Sarah",
-      16,
-      8163816,
-      "7. Holy Blockamole Infinity (Bryan M.)",
+      6,
+      8269754,
+      "7. Sarah D. and Matt B.",
       1
     ],
     [
-      35077900,
-      "David",
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
+      35126581,
+      "karun",
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
       1
     ],
     [
       35155099,
       "Molly",
-      12,
-      8139645,
-      "8. Molly J. and Nicole B.",
+      5,
+      8269622,
+      "8. Molly J. and Phil A.",
       1
     ],
     [
       35367179,
       "Jacob",
-      7,
-      8243033,
-      "7. Riley W. and Jacob W.",
-      1
-    ],
-    [
-      35491195,
-      "Sean",
-      14,
-      8137254,
-      "4. Milk (Sean M.)",
-      1
-    ],
-    [
-      37660606,
-      "Emily",
-      12,
-      8148743,
-      "1. Olivia J. and Emily S.",
-      1
+      6,
+      8264710,
+      "3. Kylee G. and Jacob W.",
+      2
     ],
     [
       37927784,
       "Matt",
-      10,
-      8171251,
-      "6. Ellie B. and Matt G.",
-      1
-    ],
-    [
-      38194146,
-      "Brett",
-      11,
-      8148416,
-      "9. May the Spike Be With You (Ash C.)",
-      2
-    ],
-    [
-      38361803,
-      "Casey",
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
+      6,
+      8276633,
+      "2. Holli D. and Matt G.",
       1
     ],
     [
@@ -1527,19 +597,11 @@
       1
     ],
     [
-      38410853,
-      "Merilyn",
-      15,
-      8164493,
-      "1. Gold Star for Effort (Merilyn V.)",
-      1
-    ],
-    [
       39155898,
       "Jeffrey",
-      16,
-      8148916,
-      "8. Team Jacob (Mark J.)",
+      5,
+      8269699,
+      "3. Danielle F. and Jeff S.",
       1
     ],
     [
@@ -1548,126 +610,54 @@
       7,
       8245277,
       "11. Nate G. and Zach B.",
-      2
-    ],
-    [
-      39325206,
-      "Mica",
-      11,
-      8173279,
-      "7. Sandy Cheeks (Mica R.)",
       1
     ],
     [
-      39777216,
-      "Yaya",
-      16,
-      8163533,
-      "3. Hustle Gang (Calvin D.)",
-      1
-    ],
-    [
-      41062593,
-      "Jordan",
-      8,
-      8191327,
-      "6. Annie H. and Jordan W.",
-      2
-    ],
-    [
-      41817930,
-      "Jacob",
-      10,
-      8159362,
-      "5. Joann L. and Jacob W.",
-      1
-    ],
-    [
-      42323817,
-      "David",
-      10,
-      8176028,
-      "3. Sue L. and David N.",
-      1
-    ],
-    [
-      42478986,
-      "Sue-Lynn",
-      10,
-      8176028,
-      "3. Sue L. and David N.",
-      1
-    ],
-    [
-      42548046,
-      "Andy",
-      16,
-      8163816,
-      "7. Holy Blockamole Infinity (Bryan M.)",
+      39574563,
+      "Kylee",
+      6,
+      8264710,
+      "3. Kylee G. and Jacob W.",
       1
     ],
     [
       42581307,
       "Connor",
-      13,
-      8137762,
-      "4. Notorious DIG (Connor D.)",
+      4,
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
       1
     ],
     [
-      44346374,
-      "Nicole",
-      14,
-      8159128,
-      "6. Twin Peaks (Dan F.)",
+      42926049,
+      "John",
+      5,
+      8261091,
+      "10. Viktoriya I. and John S.",
       1
     ],
     [
-      44346402,
-      "Ransom",
-      16,
-      8150721,
-      "1. Carolina Beach Bumpers (Ashton M.)",
-      1
-    ],
-    [
-      45106113,
-      "Mikah",
-      8,
-      8185977,
-      "9. Gabby T. and Mikah M.",
-      2
-    ],
-    [
-      45168284,
-      "Faith",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
-      1
-    ],
-    [
-      45223676,
-      "Connor",
-      15,
-      8135728,
-      "6. Volley Llamas (Daphne D.)",
+      44249011,
+      "Josh",
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
       1
     ],
     [
       45244686,
       "Donald",
-      11,
-      8175870,
-      "4. No Faith (Donald P.)",
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
       1
     ],
     [
       45248311,
       "Holli",
-      10,
-      8148569,
-      "2. Holli D. and Dan L.",
+      6,
+      8276633,
+      "2. Holli D. and Matt G.",
       1
     ],
     [
@@ -1679,155 +669,75 @@
       1
     ],
     [
-      45495747,
-      "Aj",
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
+      45443780,
+      "Michael",
+      5,
+      8270161,
+      "1. Shelby L. and Michael A.",
       1
     ],
     [
       45906751,
       "Sarah",
-      9,
-      8153805,
-      "1. Sarah U. and Logan C.",
+      6,
+      8271682,
+      "8. Sarah U. and Ben S.",
       1
     ],
     [
       45935439,
       "Jason",
-      7,
-      8241030,
-      "10. Jason O. and Dom W.",
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       2
     ],
     [
-      45960347,
-      "Joel",
-      10,
-      8148865,
-      "4. Jodie N. and Joel G.",
+      45942289,
+      "Charles",
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       1
     ],
     [
-      45979100,
-      "Olivia",
-      10,
-      8148465,
-      "1. Olivia E. and Jason O.",
+      45964525,
+      "Danielle",
+      5,
+      8269699,
+      "3. Danielle F. and Jeff S.",
       1
     ],
     [
-      46065529,
-      "Ashton",
-      16,
-      8150721,
-      "1. Carolina Beach Bumpers (Ashton M.)",
-      1
-    ],
-    [
-      46560615,
-      "Kat",
-      8,
-      8178867,
-      "4. Fran R. and Kat H.",
-      2
-    ],
-    [
-      46566898,
-      "Denise",
-      8,
-      8179958,
-      "3. Denise H. and Kim S.",
-      1
-    ],
-    [
-      46568397,
-      "William",
-      13,
-      8138261,
-      "2. Bump, Set, Dammit! (Michael G.)",
-      1
-    ],
-    [
-      46623269,
-      "Lola",
-      15,
-      8153555,
-      "2. Big Dig Energy (Chad S.)",
-      1
-    ],
-    [
-      46627282,
-      "Cristofer",
-      16,
-      8159639,
-      "5. Vacacioners (Phil M.)",
-      1
-    ],
-    [
-      46628031,
-      "kellye",
-      11,
-      8179731,
-      "8. Third Wheel Energy (Isa T.)",
-      1
-    ],
-    [
-      46867934,
-      "Sydney",
-      9,
-      8152686,
-      "2. Sydney Z. and Manny A.",
+      46848746,
+      "Shelby",
+      5,
+      8270161,
+      "1. Shelby L. and Michael A.",
       1
     ],
     [
       46898895,
       "Clayton",
-      16,
-      8163533,
-      "3. Hustle Gang (Calvin D.)",
-      1
-    ],
-    [
-      46933884,
-      "Johnny",
-      11,
-      8172362,
-      "5. Tri-Angels (Johnny P.)",
-      2
-    ],
-    [
-      46969102,
-      "Miguel",
-      15,
-      8164233,
-      "10. Carpe Digem (Eric H.)",
-      1
-    ],
-    [
-      46969143,
-      "Eric",
-      15,
-      8164233,
-      "10. Carpe Digem (Eric H.)",
+      5,
+      8275577,
+      "6. Avery E. and Clayton B.",
       1
     ],
     [
       47034997,
       "Ali",
-      12,
-      8150354,
-      "4. Yanni S. and Ali. M.",
+      5,
+      8262261,
+      "2. Ali M. and Andrew B.",
       1
     ],
     [
-      47047060,
-      "Bethany",
-      15,
-      8164233,
-      "10. Carpe Digem (Eric H.)",
+      47164644,
+      "Vanessa",
+      6,
+      8262804,
+      "10. Vanessa S. and Rudy D.",
       1
     ],
     [
@@ -1836,30 +746,6 @@
       7,
       8245277,
       "11. Nate G. and Zach B.",
-      2
-    ],
-    [
-      47994805,
-      "Gabby",
-      8,
-      8185977,
-      "9. Gabby T. and Mikah M.",
-      2
-    ],
-    [
-      48184584,
-      "Michael",
-      13,
-      8138261,
-      "2. Bump, Set, Dammit! (Michael G.)",
-      1
-    ],
-    [
-      48184594,
-      "Casey",
-      13,
-      8138261,
-      "2. Bump, Set, Dammit! (Michael G.)",
       1
     ],
     [
@@ -1868,38 +754,14 @@
       7,
       8245343,
       "12. Zach P. and Luke S.",
-      2
-    ],
-    [
-      49007140,
-      "Jalen",
-      16,
-      8163533,
-      "3. Hustle Gang (Calvin D.)",
-      1
-    ],
-    [
-      49008374,
-      "JT",
-      15,
-      8159903,
-      "8. Gold Diggerz (JT N.)",
-      1
-    ],
-    [
-      49305252,
-      "Brittany",
-      13,
-      8148907,
-      "11. What Court Are We On (Bear S.)",
       1
     ],
     [
       49365824,
       "Jolene",
-      12,
-      8138562,
-      "7. Sarah S. and Jo P.",
+      5,
+      8268970,
+      "5. Jo P. and Bill S.",
       1
     ],
     [
@@ -1911,19 +773,11 @@
       1
     ],
     [
-      49397436,
-      "Juliana",
-      12,
-      8161616,
-      "5. Juliana T. and Lauren W.",
-      1
-    ],
-    [
-      49754764,
-      "Lauren",
-      12,
-      8161616,
-      "5. Juliana T. and Lauren W.",
+      49426556,
+      "Bethani",
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
       1
     ],
     [
@@ -1935,595 +789,107 @@
       1
     ],
     [
-      49848064,
-      "Stephanie",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      49859817,
-      "David",
-      13,
-      8150563,
-      "7. The Thurmanators (David Z.)",
-      1
-    ],
-    [
-      49869006,
-      "Helen",
-      9,
-      8159552,
-      "8. Helen L. and George C.",
-      2
-    ],
-    [
-      49879219,
-      "Jodie",
-      10,
-      8148865,
-      "4. Jodie N. and Joel G.",
-      1
-    ],
-    [
-      49887623,
-      "Christina",
-      13,
-      8137775,
-      "5. Sets Pistols (Christina Z.)",
-      1
-    ],
-    [
-      50025583,
-      "Julia",
-      8,
-      8178840,
-      "10. Julia V. and Beth B.",
-      2
-    ],
-    [
-      51016581,
-      "Carl",
-      11,
-      8153216,
-      "2. Volley Llamas (Jamie D.)",
-      1
-    ],
-    [
-      51139908,
-      "Sarah",
-      13,
-      8169638,
-      "12. Bump Buddies (Mitch L.)",
-      1
-    ],
-    [
-      51140157,
-      "Mitch",
-      13,
-      8169638,
-      "12. Bump Buddies (Mitch L.)",
-      1
-    ],
-    [
-      51141663,
-      "Inah",
-      13,
-      8169638,
-      "12. Bump Buddies (Mitch L.)",
-      1
-    ],
-    [
-      51263976,
-      "Collin",
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      51314898,
-      "Jordan",
-      16,
-      8150721,
-      "1. Carolina Beach Bumpers (Ashton M.)",
-      1
-    ],
-    [
       51413808,
       "Carlo",
-      13,
-      8137762,
-      "4. Notorious DIG (Connor D.)",
-      1
-    ],
-    [
-      51435336,
-      "Blake",
-      14,
-      8159110,
-      "5. Watermelon (Lauren K.)",
-      1
-    ],
-    [
-      51852223,
-      "Bear",
-      13,
-      8148907,
-      "11. What Court Are We On (Bear S.)",
-      1
-    ],
-    [
-      52168777,
-      "Eliza",
-      14,
-      8154126,
-      "7. Bongos (Joseph M.)",
-      1
-    ],
-    [
-      52192931,
-      "SEAN",
-      15,
-      8153555,
-      "2. Big Dig Energy (Chad S.)",
-      1
-    ],
-    [
-      52234319,
-      "Brittany",
-      13,
-      8150563,
-      "7. The Thurmanators (David Z.)",
-      1
-    ],
-    [
-      52256129,
-      "Faith",
-      16,
-      8150950,
-      "2. Not Good at Volleyball Puns (Daniel A.)",
-      1
-    ],
-    [
-      52265111,
-      "Chelsea",
-      16,
-      8163520,
-      "6. Bombaclat! (Aatir A.)",
-      1
-    ],
-    [
-      52392326,
-      "Joseph",
-      14,
-      8154126,
-      "7. Bongos (Joseph M.)",
-      1
-    ],
-    [
-      52703379,
-      "Brooke",
-      8,
-      8179595,
-      "1. Brooke F. and Angel H.",
-      1
-    ],
-    [
-      53178353,
-      "Anna",
-      14,
-      8137254,
-      "4. Milk (Sean M.)",
-      1
-    ],
-    [
-      53185400,
-      "Daniel",
-      16,
-      8150950,
-      "2. Not Good at Volleyball Puns (Daniel A.)",
+      4,
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
       1
     ],
     [
       53277253,
       "Kaegan",
-      9,
-      8173044,
+      5,
+      8275639,
       "7. Kaegan W. and Jon N.",
       1
     ],
     [
-      53474081,
-      "Ali",
-      14,
-      8165690,
-      "8. Net Ninjas (Ali F.)",
-      1
-    ],
-    [
-      53477234,
-      "Manav",
-      13,
-      8150563,
-      "7. The Thurmanators (David Z.)",
-      1
-    ],
-    [
-      53529639,
-      "Phil",
-      11,
-      8158925,
-      "3. Respect Your Elders (Heather B.)",
-      1
-    ],
-    [
-      53567732,
-      "Jean-Andre",
-      13,
-      8155575,
-      "6. Save a Horse, Dig a Volleyball (Sarah F.)",
-      1
-    ],
-    [
-      53587344,
-      "Doria",
-      8,
-      8179406,
-      "5. Doria O. and Anna S.",
+      53558260,
+      "Madi",
+      4,
+      8272392,
+      "7. Sandy Patch Kids (Curtis J.)",
       1
     ],
     [
       53603935,
       "Dane",
-      7,
-      8241711,
-      "1. Dane R. and Carson S.",
-      1
-    ],
-    [
-      53615881,
-      "Anna",
-      8,
-      8179406,
-      "5. Doria O. and Anna S.",
-      1
+      6,
+      8261226,
+      "5. Mary K. and Dane R.",
+      2
     ],
     [
       53615950,
       "Sarah",
-      11,
-      8190678,
-      "10. Free Agents (Jason T.)",
-      2
-    ],
-    [
-      53966997,
-      "Maddison",
-      13,
-      8148907,
-      "11. What Court Are We On (Bear S.)",
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
       1
     ],
     [
-      54222067,
-      "Catalina",
-      13,
-      8147602,
-      "8. Unprotected Sets (Catalina P.)",
+      53727774,
+      "Mary",
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       1
     ],
     [
-      54260372,
-      "Nick",
-      13,
-      8137775,
-      "5. Sets Pistols (Christina Z.)",
-      1
-    ],
-    [
-      54267814,
-      "Tyler",
-      13,
-      8147602,
-      "8. Unprotected Sets (Catalina P.)",
-      1
-    ],
-    [
-      54267817,
-      "Samuel",
-      13,
-      8147602,
-      "8. Unprotected Sets (Catalina P.)",
-      1
-    ],
-    [
-      54268790,
-      "Hannah",
-      13,
-      8147602,
-      "8. Unprotected Sets (Catalina P.)",
-      1
-    ],
-    [
-      54284882,
-      "Dennis",
-      13,
-      8159435,
-      "10. 50/50 (Oscar G.)",
-      1
-    ],
-    [
-      54298552,
-      "Jonatan",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
+      54298363,
+      "Grace",
+      4,
+      8266849,
+      "3. Injured Reserve!! (Joe R.)",
       1
     ],
     [
       54319380,
       "Madison",
-      12,
-      8156795,
-      "9. Liz C. and Madison P.",
+      6,
+      8276462,
+      "4. Madison P. and Kumar R.",
       1
     ],
     [
-      54336214,
-      "Logan",
-      9,
-      8153805,
-      "1. Sarah U. and Logan C.",
-      2
-    ],
-    [
-      54407533,
-      "Hector",
-      10,
-      8190694,
-      "10. Lauren V. and Hector T.",
+      54689724,
+      "Jackson",
+      4,
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       1
     ],
     [
-      54415783,
-      "Javier",
-      14,
-      8165690,
-      "8. Net Ninjas (Ali F.)",
+      56677110,
+      "Danny",
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
       1
     ],
     [
-      54426683,
-      "Jacob",
-      16,
-      8150950,
-      "2. Not Good at Volleyball Puns (Daniel A.)",
-      1
-    ],
-    [
-      55428638,
-      "Ellie",
-      10,
-      8171251,
-      "6. Ellie B. and Matt G.",
-      1
-    ],
-    [
-      55479882,
-      "Leslie",
-      15,
-      8162254,
-      "4. The Replacements (Joe R.)",
-      1
-    ],
-    [
-      55558468,
-      "Thanh",
-      13,
-      8137775,
-      "5. Sets Pistols (Christina Z.)",
-      1
-    ],
-    [
-      55630518,
-      "Grayson",
-      15,
-      8159903,
-      "8. Gold Diggerz (JT N.)",
-      1
-    ],
-    [
-      55642051,
-      "Caleb",
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
-      1
-    ],
-    [
-      55675120,
-      "Isabel",
-      15,
-      8148877,
-      "7. Can You Dig It? (Marc S.)",
-      1
-    ],
-    [
-      55716045,
-      "Rachel",
-      13,
-      8155575,
-      "6. Save a Horse, Dig a Volleyball (Sarah F.)",
-      1
-    ],
-    [
-      55737640,
-      "Paolo",
-      13,
-      8137762,
-      "4. Notorious DIG (Connor D.)",
-      1
-    ],
-    [
-      55938787,
-      "Julianna",
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
-      1
-    ],
-    [
-      56429116,
-      "Joe",
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
-      1
-    ],
-    [
-      56640764,
-      "Matthew",
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
-      1
-    ],
-    [
-      56679920,
-      "Jaimie",
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
-      1
-    ],
-    [
-      56689950,
-      "Daniel",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
-      1
-    ],
-    [
-      56707771,
-      "Joshua",
-      16,
-      8159639,
-      "5. Vacacioners (Phil M.)",
-      1
-    ],
-    [
-      56719587,
-      "Will",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
-      1
-    ],
-    [
-      56720825,
-      "Rudy",
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
-      1
-    ],
-    [
-      56723759,
-      "Sam",
-      15,
-      8164493,
-      "1. Gold Star for Effort (Merilyn V.)",
+      56762555,
+      "Viktoriya",
+      5,
+      8261091,
+      "10. Viktoriya I. and John S.",
       1
     ],
     [
       57653048,
       "Carson",
-      7,
-      8241711,
-      "1. Dane R. and Carson S.",
+      5,
+      8271553,
+      "9. Tiffany S. and Carson S.",
       2
     ],
     [
       57693595,
       "Lexi",
-      13,
-      8137762,
-      "4. Notorious DIG (Connor D.)",
-      1
-    ],
-    [
-      57699748,
-      "Morgan",
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
-      1
-    ],
-    [
-      57705359,
-      "Amanda",
-      13,
-      8137775,
-      "5. Sets Pistols (Christina Z.)",
-      1
-    ],
-    [
-      57712885,
-      "Chris",
-      11,
-      8172362,
-      "5. Tri-Angels (Johnny P.)",
-      1
-    ],
-    [
-      57727430,
-      "Jacob",
-      15,
-      8146380,
-      "9. Holy Balls (Jacob Y.)",
-      1
-    ],
-    [
-      57744675,
-      "Delaney",
-      16,
-      8159639,
-      "5. Vacacioners (Phil M.)",
-      1
-    ],
-    [
-      57749870,
-      "Taylor",
-      9,
-      8161071,
-      "3. Taylor P. and Carson S.",
-      1
-    ],
-    [
-      57799613,
-      "lauren",
-      10,
-      8190694,
-      "10. Lauren V. and Hector T.",
-      1
-    ],
-    [
-      57810251,
-      "Nathaniel",
-      13,
-      8148907,
-      "11. What Court Are We On (Bear S.)",
-      1
-    ],
-    [
-      57812964,
-      "Oscar",
-      13,
-      8159435,
-      "10. 50/50 (Oscar G.)",
+      4,
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
       1
     ],
     [
@@ -2537,321 +903,153 @@
     [
       57827553,
       "Angel",
-      8,
-      8179595,
-      "1. Brooke F. and Angel H.",
-      1
-    ],
-    [
-      57850164,
-      "Ryan",
-      15,
-      8159903,
-      "8. Gold Diggerz (JT N.)",
-      1
-    ],
-    [
-      58318135,
-      "Daniel",
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
-      1
-    ],
-    [
-      58469200,
-      "Steven",
-      15,
-      8146380,
-      "9. Holy Balls (Jacob Y.)",
-      1
-    ],
-    [
-      58476420,
-      "Andrew",
-      15,
-      8146380,
-      "9. Holy Balls (Jacob Y.)",
-      1
-    ],
-    [
-      58487459,
-      "Mohan",
-      13,
-      8150563,
-      "7. The Thurmanators (David Z.)",
-      1
-    ],
-    [
-      58492570,
-      "Nikheel",
-      15,
-      8148116,
-      "5. Shank You Very Much (Jaimie M.)",
+      4,
+      8261516,
+      "2. Ho Ho Hold My Beer (Annie H.)",
       1
     ],
     [
       58527656,
       "Payden",
-      13,
-      8155575,
-      "6. Save a Horse, Dig a Volleyball (Sarah F.)",
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
+      1
+    ],
+    [
+      58527736,
+      "Bill",
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
       1
     ],
     [
       58528101,
       "Zen",
-      13,
-      8155575,
-      "6. Save a Horse, Dig a Volleyball (Sarah F.)",
-      1
-    ],
-    [
-      58551386,
-      "Cami",
-      13,
-      8159435,
-      "10. 50/50 (Oscar G.)",
-      1
-    ],
-    [
-      58551394,
-      "Daniel",
-      13,
-      8159435,
-      "10. 50/50 (Oscar G.)",
-      1
-    ],
-    [
-      58556586,
-      "Paige",
-      15,
-      8159903,
-      "8. Gold Diggerz (JT N.)",
-      1
-    ],
-    [
-      58558118,
-      "Gabriela",
-      11,
-      8181763,
-      "1. Gold Diggers (Gabriela C.)",
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
       1
     ],
     [
       58573685,
       "Annie",
-      8,
-      8191327,
-      "6. Annie H. and Jordan W.",
-      1
-    ],
-    [
-      58578750,
-      "Steven",
-      15,
-      8164233,
-      "10. Carpe Digem (Eric H.)",
-      1
-    ],
-    [
-      58592062,
-      "Corey",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      58594223,
-      "Amber",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      58595399,
-      "Nicholas",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      58596833,
-      "Keegan",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
-      1
-    ],
-    [
-      58605089,
-      "Oscar",
-      13,
-      8138261,
-      "2. Bump, Set, Dammit! (Michael G.)",
-      1
-    ],
-    [
-      58611963,
-      "Jason",
-      13,
-      8169638,
-      "12. Bump Buddies (Mitch L.)",
-      1
-    ],
-    [
-      58627962,
-      "Matthew",
-      16,
-      8163520,
-      "6. Bombaclat! (Aatir A.)",
-      1
-    ],
-    [
-      58629997,
-      "Kelly",
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
-      1
-    ],
-    [
-      58630015,
-      "Adam",
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
-      1
-    ],
-    [
-      58630124,
-      "Kara",
-      13,
-      8171848,
-      "9. Get diggy wit it (Rudy G.)",
+      4,
+      8261516,
+      "2. Ho Ho Hold My Beer (Annie H.)",
       1
     ],
     [
       58654058,
       "Gabrielle",
-      11,
-      8175870,
-      "4. No Faith (Donald P.)",
-      1
-    ],
-    [
-      58655683,
-      "Amari",
-      11,
-      8175870,
-      "4. No Faith (Donald P.)",
-      1
-    ],
-    [
-      58671854,
-      "Raul",
-      11,
-      8173279,
-      "7. Sandy Cheeks (Mica R.)",
-      1
-    ],
-    [
-      58681232,
-      "Catherine",
-      8,
-      8179782,
-      "8. Cat H. and Deanna V.",
-      1
-    ],
-    [
-      58683629,
-      "Deanna",
-      8,
-      8179782,
-      "8. Cat H. and Deanna V.",
-      1
-    ],
-    [
-      58686396,
-      "Miguel",
-      10,
-      8182699,
-      "9. Vanessa M. and Miguel M.",
-      1
-    ],
-    [
-      58692789,
-      "DeWitt",
-      11,
-      8181763,
-      "1. Gold Diggers (Gabriela C.)",
-      1
-    ],
-    [
-      58696742,
-      "Vanessa",
-      10,
-      8182699,
-      "9. Vanessa M. and Miguel M.",
-      1
-    ],
-    [
-      58702035,
-      "Gregorio",
-      11,
-      8181763,
-      "1. Gold Diggers (Gabriela C.)",
-      1
-    ],
-    [
-      58713874,
-      "Anna",
-      8,
-      8186968,
-      "2. Annie J. and Anna C.",
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
       1
     ],
     [
       58721068,
       "Annie",
-      8,
-      8186968,
-      "2. Annie J. and Anna C.",
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
       1
     ],
     [
-      58759859,
-      "yvette",
-      11,
-      8172362,
-      "5. Tri-Angels (Johnny P.)",
+      59272183,
+      "Mary",
+      6,
+      8261226,
+      "5. Mary K. and Dane R.",
       1
     ],
     [
-      58977329,
-      "Krystyna",
-      13,
-      8142399,
-      "1. Beach Please (Annie L.)",
+      59307158,
+      "William",
+      5,
+      8268970,
+      "5. Jo P. and Bill S.",
       1
     ],
     [
-      58987827,
-      "Josh",
-      14,
-      8151238,
-      "2. Score Check (Julianna T.)",
+      59310925,
+      "Ruben",
+      4,
+      8261516,
+      "2. Ho Ho Hold My Beer (Annie H.)",
       1
     ],
     [
-      59234717,
-      "Kenneth",
-      13,
-      8167138,
-      "3. Feeling Setsy (Corey M.)",
+      59356618,
+      "Brandon",
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
+      1
+    ],
+    [
+      59362624,
+      "chase",
+      4,
+      8277066,
+      "6. Positivity (Donald P.)",
+      1
+    ],
+    [
+      59364909,
+      "Allyson",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      59365067,
+      "Mason",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      59365089,
+      "Daniel",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      59365687,
+      "Mason",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      59366138,
+      "LeighAnn",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      59368878,
+      "Benjamin",
+      6,
+      8271682,
+      "8. Sarah U. and Ben S.",
+      1
+    ],
+    [
+      59376868,
+      "Yamilet",
+      4,
+      8280905,
+      "4. Just The Tips (Allyson D.)",
       1
     ]
   ]

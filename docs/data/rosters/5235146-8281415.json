@@ -1,0 +1,25 @@
+{
+  "programId": 5235146,
+  "teamId": 8281415,
+  "teamName": "5. Notorious D.I.G. (Lexi A.)",
+  "players": [
+    {
+      "userId": 57693595,
+      "firstName": "Lexi",
+      "lastInitial": "A.",
+      "isCaptain": true
+    },
+    {
+      "userId": 42581307,
+      "firstName": "Connor",
+      "lastInitial": "D.",
+      "isCaptain": false
+    },
+    {
+      "userId": 51413808,
+      "firstName": "Carlo",
+      "lastInitial": "P.",
+      "isCaptain": false
+    }
+  ]
+}

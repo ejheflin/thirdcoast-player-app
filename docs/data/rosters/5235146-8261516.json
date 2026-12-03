@@ -1,0 +1,31 @@
+{
+  "programId": 5235146,
+  "teamId": 8261516,
+  "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+  "players": [
+    {
+      "userId": 21071014,
+      "firstName": "Aatir",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58573685,
+      "firstName": "Annie",
+      "lastInitial": "H.",
+      "isCaptain": true
+    },
+    {
+      "userId": 57827553,
+      "firstName": "Angel",
+      "lastInitial": "H.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59310925,
+      "firstName": "Ruben",
+      "lastInitial": "R.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -134,6 +134,12 @@
       "teamId": 8241030,
       "teamName": "10. Jason O. and Dom W.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8263514,
+      "teamName": "1. Charlie’s Angels (Jason O.)",
+      "isCaptain": true
     }
   ]
 }

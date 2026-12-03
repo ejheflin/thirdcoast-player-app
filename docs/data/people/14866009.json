@@ -134,6 +134,12 @@
       "teamId": 6393771,
       "teamName": "6. Mike G. & Gary C.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235146,
+      "teamId": 8266849,
+      "teamName": "3. Injured Reserve!! (Joe R.)",
+      "isCaptain": false
     }
   ]
 }

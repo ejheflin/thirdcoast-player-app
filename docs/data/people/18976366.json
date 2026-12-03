@@ -194,6 +194,12 @@
       "teamId": 6446390,
       "teamName": "3. Liz C. & Taylor B.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235124,
+      "teamId": 8271011,
+      "teamName": "9. Taylor B. and Luigi H.",
+      "isCaptain": true
     }
   ]
 }

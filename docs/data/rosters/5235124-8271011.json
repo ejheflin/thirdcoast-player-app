@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8271011,
+  "teamName": "9. Taylor B. and Luigi H.",
+  "players": [
+    {
+      "userId": 18976366,
+      "firstName": "Taylor",
+      "lastInitial": "B.",
+      "isCaptain": true
+    },
+    {
+      "userId": 14705833,
+      "firstName": "Luis",
+      "lastInitial": "H.",
+      "isCaptain": false
+    }
+  ]
+}

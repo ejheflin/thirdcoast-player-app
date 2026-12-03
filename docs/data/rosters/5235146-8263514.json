@@ -1,0 +1,37 @@
+{
+  "programId": 5235146,
+  "teamId": 8263514,
+  "teamName": "1. Charlie’s Angels (Jason O.)",
+  "players": [
+    {
+      "userId": 53727774,
+      "firstName": "Mary",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 54689724,
+      "firstName": "Jackson",
+      "lastInitial": "C.",
+      "isCaptain": false
+    },
+    {
+      "userId": 22232572,
+      "firstName": "Avery",
+      "lastInitial": "E.",
+      "isCaptain": false
+    },
+    {
+      "userId": 45935439,
+      "firstName": "Jason",
+      "lastInitial": "O.",
+      "isCaptain": true
+    },
+    {
+      "userId": 45942289,
+      "firstName": "Charles",
+      "lastInitial": "U.",
+      "isCaptain": false
+    }
+  ]
+}

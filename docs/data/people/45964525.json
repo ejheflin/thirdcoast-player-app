@@ -134,6 +134,12 @@
       "teamId": 7568164,
       "teamName": "7. Olivia J. and Danielle F.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235137,
+      "teamId": 8269699,
+      "teamName": "3. Danielle F. and Jeff S.",
+      "isCaptain": true
     }
   ]
 }

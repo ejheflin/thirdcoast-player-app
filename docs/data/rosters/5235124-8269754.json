@@ -1,0 +1,19 @@
+{
+  "programId": 5235124,
+  "teamId": 8269754,
+  "teamName": "7. Sarah D. and Matt B.",
+  "players": [
+    {
+      "userId": 14645944,
+      "firstName": "Mathieu",
+      "lastInitial": "B.",
+      "isCaptain": true
+    },
+    {
+      "userId": 33061706,
+      "firstName": "Sarah",
+      "lastInitial": "D.",
+      "isCaptain": false
+    }
+  ]
+}

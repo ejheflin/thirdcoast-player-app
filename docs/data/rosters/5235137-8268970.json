@@ -1,0 +1,19 @@
+{
+  "programId": 5235137,
+  "teamId": 8268970,
+  "teamName": "5. Jo P. and Bill S.",
+  "players": [
+    {
+      "userId": 49365824,
+      "firstName": "Jolene",
+      "lastInitial": "P.",
+      "isCaptain": true
+    },
+    {
+      "userId": 59307158,
+      "firstName": "William",
+      "lastInitial": "S.",
+      "isCaptain": false
+    }
+  ]
+}

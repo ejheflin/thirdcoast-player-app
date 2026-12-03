@@ -1,0 +1,37 @@
+{
+  "programId": 5235146,
+  "teamId": 8277066,
+  "teamName": "6. Positivity (Donald P.)",
+  "players": [
+    {
+      "userId": 59356618,
+      "firstName": "Brandon",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58721068,
+      "firstName": "Annie",
+      "lastInitial": "J.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58654058,
+      "firstName": "Gabrielle",
+      "lastInitial": "L.",
+      "isCaptain": false
+    },
+    {
+      "userId": 45244686,
+      "firstName": "Donald",
+      "lastInitial": "P.",
+      "isCaptain": true
+    },
+    {
+      "userId": 59362624,
+      "firstName": "chase",
+      "lastInitial": "B.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "programId": 5235137,
+  "teamId": 8262261,
+  "teamName": "2. Ali M. and Andrew B.",
+  "players": [
+    {
+      "userId": 15557857,
+      "firstName": "Andrew",
+      "lastInitial": "B.",
+      "isCaptain": true
+    },
+    {
+      "userId": 47034997,
+      "firstName": "Ali",
+      "lastInitial": "M.",
+      "isCaptain": false
+    }
+  ]
+}

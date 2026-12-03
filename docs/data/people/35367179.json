@@ -134,6 +134,12 @@
       "teamId": 8243033,
       "teamName": "7. Riley W. and Jacob W.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235124,
+      "teamId": 8264710,
+      "teamName": "3. Kylee G. and Jacob W.",
+      "isCaptain": true
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "programId": 5235137,
+  "teamId": 8275577,
+  "teamName": "6. Avery E. and Clayton B.",
+  "players": [
+    {
+      "userId": 46898895,
+      "firstName": "Clayton",
+      "lastInitial": "B.",
+      "isCaptain": true
+    },
+    {
+      "userId": 22232572,
+      "firstName": "Avery",
+      "lastInitial": "E.",
+      "isCaptain": false
+    }
+  ]
+}
