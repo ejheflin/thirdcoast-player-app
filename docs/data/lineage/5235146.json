@@ -37,7 +37,7 @@
           "move": null,
           "position": 2,
           "teamCount": 8,
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
           "ties": 0
         }
@@ -122,7 +122,7 @@
           "position": 7,
           "teamCount": 8,
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "ties": 0
         }
       ]
