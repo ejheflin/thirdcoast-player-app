@@ -45,13 +45,31 @@
           "teamId": 8261516,
           "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
           "result": "win",
-          "score": 25
+          "score": 2
         },
         {
           "teamId": 8280905,
           "teamName": "4. Just The Tips (Allyson D.)",
           "result": "loss",
-          "score": 18
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14711401,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8280905,
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8261332,
+          "teamName": "8. The Noel-It-Alls (Sarah F.)",
+          "result": "win",
+          "score": 2
         }
       ]
     }

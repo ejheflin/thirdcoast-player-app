@@ -2,6 +2,24 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8276633,
+    "teamName": "2. Holli D. and Matt G."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8264710,
+    "teamName": "3. Kylee G. and Jacob W."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8271682,
+    "teamName": "8. Sarah U. and Ben S."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8261226,
     "teamName": "5. Mary K. and Dane R."
   },
@@ -10,12 +28,6 @@
     "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8262804,
     "teamName": "10. Vanessa S. and Rudy D."
-  },
-  {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8264710,
-    "teamName": "3. Kylee G. and Jacob W."
   },
   {
     "programId": 5235124,
@@ -38,12 +50,6 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8271682,
-    "teamName": "8. Sarah U. and Ben S."
-  },
-  {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8275478,
     "teamName": "1. Michelle C. and Josman R."
   },
@@ -54,28 +60,10 @@
     "teamName": "4. Madison P. and Kumar R."
   },
   {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8276633,
-    "teamName": "2. Holli D. and Matt G."
-  },
-  {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8268970,
-    "teamName": "5. Jo P. and Bill S."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8275639,
-    "teamName": "7. Kaegan W. and Jon N."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8269699,
-    "teamName": "3. Danielle F. and Jeff S."
+    "teamId": 8269622,
+    "teamName": "8. Molly J. and Phil A."
   },
   {
     "programId": 5235137,
@@ -86,26 +74,32 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8262261,
-    "teamName": "2. Ali M. and Andrew B."
+    "teamId": 8268970,
+    "teamName": "5. Jo P. and Bill S."
   },
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8269622,
-    "teamName": "8. Molly J. and Phil A."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8270161,
-    "teamName": "1. Shelby L. and Michael A."
+    "teamId": 8269699,
+    "teamName": "3. Danielle F. and Jeff S."
   },
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8271430,
     "teamName": "4. Elaine L. and Eric W."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8275639,
+    "teamName": "7. Kaegan W. and Jon N."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8262261,
+    "teamName": "2. Ali M. and Andrew B."
   },
   {
     "programId": 5235137,
@@ -118,6 +112,12 @@
     "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8275577,
     "teamName": "6. Avery E. and Clayton B."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8270161,
+    "teamName": "1. Shelby L. and Michael A."
   },
   {
     "programId": 5235146,
@@ -134,14 +134,14 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8280905,
-    "teamName": "4. Just The Tips (Allyson D.)"
+    "teamId": 8261332,
+    "teamName": "8. The Noel-It-Alls (Sarah F.)"
   },
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8261332,
-    "teamName": "8. The Noel-It-Alls (Sarah F.)"
+    "teamId": 8280905,
+    "teamName": "4. Just The Tips (Allyson D.)"
   },
   {
     "programId": 5235146,

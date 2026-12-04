@@ -20,25 +20,25 @@
       "wins": 1,
       "losses": 0,
       "ties": 0,
-      "points": 25
+      "points": 2
     },
     {
       "position": 3,
-      "teamId": 8280905,
-      "teamName": "4. Just The Tips (Allyson D.)",
+      "teamId": 8261332,
+      "teamName": "8. The Noel-It-Alls (Sarah F.)",
       "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 1,
+      "wins": 1,
+      "losses": 0,
       "ties": 0,
-      "points": 18
+      "points": 2
     },
     {
       "position": 4,
-      "teamId": 8261332,
-      "teamName": "8. The Noel-It-Alls (Sarah F.)",
-      "gamesPlayed": 0,
+      "teamId": 8280905,
+      "teamName": "4. Just The Tips (Allyson D.)",
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 0,
+      "losses": 2,
       "ties": 0,
       "points": 0
     },
