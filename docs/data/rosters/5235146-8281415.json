@@ -20,6 +20,12 @@
       "firstName": "Carlo",
       "lastInitial": "P.",
       "isCaptain": false
+    },
+    {
+      "userId": 55737640,
+      "firstName": "Paolo",
+      "lastInitial": "P.",
+      "isCaptain": false
     }
   ]
 }

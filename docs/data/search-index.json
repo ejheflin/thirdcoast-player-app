@@ -52,8 +52,8 @@
   "teams": [
     [
       4,
-      8261332,
-      "8. The Noel-It-Alls (Sarah F.)",
+      8263514,
+      "1. Charlie’s Angels (Jason O.)",
       1
     ],
     [
@@ -64,8 +64,14 @@
     ],
     [
       4,
-      8263514,
-      "1. Charlie’s Angels (Jason O.)",
+      8280905,
+      "4. Just The Tips (Allyson D.)",
+      1
+    ],
+    [
+      4,
+      8261332,
+      "8. The Noel-It-Alls (Sarah F.)",
       1
     ],
     [
@@ -88,14 +94,26 @@
     ],
     [
       4,
-      8280905,
-      "4. Just The Tips (Allyson D.)",
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
       1
     ],
     [
-      4,
-      8281415,
-      "5. Notorious D.I.G. (Lexi A.)",
+      5,
+      8268970,
+      "5. Jo P. and Bill S.",
+      1
+    ],
+    [
+      5,
+      8275639,
+      "7. Kaegan W. and Jon N.",
+      1
+    ],
+    [
+      5,
+      8269699,
+      "3. Danielle F. and Jeff S.",
       1
     ],
     [
@@ -112,20 +130,8 @@
     ],
     [
       5,
-      8268970,
-      "5. Jo P. and Bill S.",
-      1
-    ],
-    [
-      5,
       8269622,
       "8. Molly J. and Phil A.",
-      1
-    ],
-    [
-      5,
-      8269699,
-      "3. Danielle F. and Jeff S.",
       1
     ],
     [
@@ -150,12 +156,6 @@
       5,
       8275577,
       "6. Avery E. and Clayton B.",
-      1
-    ],
-    [
-      5,
-      8275639,
-      "7. Kaegan W. and Jon N.",
       1
     ],
     [
@@ -232,12 +232,6 @@
     ],
     [
       7,
-      8243033,
-      "7. Riley W. and Jacob W.",
-      1
-    ],
-    [
-      7,
       8243650,
       "6. Rus A. and Ryan S.",
       1
@@ -250,20 +244,8 @@
     ],
     [
       7,
-      8241711,
-      "1. Dane R. and Carson S.",
-      1
-    ],
-    [
-      7,
-      8241030,
-      "10. Jason O. and Dom W.",
-      1
-    ],
-    [
-      7,
-      8241620,
-      "9. Gordon P. and Harley G.",
+      8243033,
+      "7. Riley W. and Jacob W.",
       1
     ],
     [
@@ -274,8 +256,26 @@
     ],
     [
       7,
-      8245448,
-      "8. Gary C. and Chris H.",
+      8241030,
+      "10. Jason O. and Dom W.",
+      1
+    ],
+    [
+      7,
+      8245676,
+      "5. Blake C. and Leo Y.",
+      1
+    ],
+    [
+      7,
+      8241620,
+      "9. Gordon P. and Harley G.",
+      1
+    ],
+    [
+      7,
+      8241711,
+      "1. Dane R. and Carson S.",
       1
     ],
     [
@@ -286,8 +286,8 @@
     ],
     [
       7,
-      8245676,
-      "5. Blake C. and Leo Y.",
+      8245448,
+      "8. Gary C. and Chris H.",
       1
     ]
   ],
@@ -858,6 +858,14 @@
       4,
       8263514,
       "1. Charlie’s Angels (Jason O.)",
+      1
+    ],
+    [
+      55737640,
+      "Paolo",
+      4,
+      8281415,
+      "5. Notorious D.I.G. (Lexi A.)",
       1
     ],
     [

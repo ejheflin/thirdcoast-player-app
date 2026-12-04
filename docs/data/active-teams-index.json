@@ -62,6 +62,24 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8268970,
+    "teamName": "5. Jo P. and Bill S."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8275639,
+    "teamName": "7. Kaegan W. and Jon N."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8269699,
+    "teamName": "3. Danielle F. and Jeff S."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8261091,
     "teamName": "10. Viktoriya I. and John S."
   },
@@ -74,20 +92,8 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8268970,
-    "teamName": "5. Jo P. and Bill S."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8269622,
     "teamName": "8. Molly J. and Phil A."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8269699,
-    "teamName": "3. Danielle F. and Jeff S."
   },
   {
     "programId": 5235137,
@@ -114,16 +120,10 @@
     "teamName": "6. Avery E. and Clayton B."
   },
   {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8275639,
-    "teamName": "7. Kaegan W. and Jon N."
-  },
-  {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8261332,
-    "teamName": "8. The Noel-It-Alls (Sarah F.)"
+    "teamId": 8263514,
+    "teamName": "1. Charlie’s Angels (Jason O.)"
   },
   {
     "programId": 5235146,
@@ -134,8 +134,14 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8263514,
-    "teamName": "1. Charlie’s Angels (Jason O.)"
+    "teamId": 8280905,
+    "teamName": "4. Just The Tips (Allyson D.)"
+  },
+  {
+    "programId": 5235146,
+    "programName": "Thursday Coed 4s B Mini League",
+    "teamId": 8261332,
+    "teamName": "8. The Noel-It-Alls (Sarah F.)"
   },
   {
     "programId": 5235146,
@@ -158,12 +164,6 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8280905,
-    "teamName": "4. Just The Tips (Allyson D.)"
-  },
-  {
-    "programId": 5235146,
-    "programName": "Thursday Coed 4s B Mini League",
     "teamId": 8281415,
     "teamName": "5. Notorious D.I.G. (Lexi A.)"
   },
@@ -182,12 +182,6 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8243033,
-    "teamName": "7. Riley W. and Jacob W."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
     "teamId": 8243650,
     "teamName": "6. Rus A. and Ryan S."
   },
@@ -200,20 +194,8 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8241711,
-    "teamName": "1. Dane R. and Carson S."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8241030,
-    "teamName": "10. Jason O. and Dom W."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8241620,
-    "teamName": "9. Gordon P. and Harley G."
+    "teamId": 8243033,
+    "teamName": "7. Riley W. and Jacob W."
   },
   {
     "programId": 5221493,
@@ -224,8 +206,26 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245448,
-    "teamName": "8. Gary C. and Chris H."
+    "teamId": 8241030,
+    "teamName": "10. Jason O. and Dom W."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8245676,
+    "teamName": "5. Blake C. and Leo Y."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8241620,
+    "teamName": "9. Gordon P. and Harley G."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8241711,
+    "teamName": "1. Dane R. and Carson S."
   },
   {
     "programId": 5221493,
@@ -236,7 +236,7 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245676,
-    "teamName": "5. Blake C. and Leo Y."
+    "teamId": 8245448,
+    "teamName": "8. Gary C. and Chris H."
   }
 ]

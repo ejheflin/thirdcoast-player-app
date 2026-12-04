@@ -1,4 +1,59 @@
 {
   "programId": 5235146,
-  "games": []
+  "games": [
+    {
+      "activityId": 14711395,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8263514,
+          "teamName": "1. Charlie’s Angels (Jason O.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8266849,
+          "teamName": "3. Injured Reserve!! (Joe R.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14711398,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8263514,
+          "teamName": "1. Charlie’s Angels (Jason O.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8281415,
+          "teamName": "5. Notorious D.I.G. (Lexi A.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14711399,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8261516,
+          "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+          "result": "win",
+          "score": 25
+        },
+        {
+          "teamId": 8280905,
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "result": "loss",
+          "score": 18
+        }
+      ]
+    }
+  ]
 }
