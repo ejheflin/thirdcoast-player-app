@@ -108,6 +108,42 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713206,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8271011,
+          "teamName": "9. Taylor B. and Luigi H.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8262804,
+          "teamName": "10. Vanessa S. and Rudy D.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713208,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8271604,
+          "teamName": "6. Mili V. and Isa T.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8262804,
+          "teamName": "10. Vanessa S. and Rudy D.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
