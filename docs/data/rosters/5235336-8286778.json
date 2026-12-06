@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8286778,
+  "teamName": "1. Denise H. and Gary C.",
+  "players": [
+    {
+      "userId": 22933984,
+      "firstName": "Gary",
+      "lastInitial": "C.",
+      "isCaptain": false
+    },
+    {
+      "userId": 46566898,
+      "firstName": "Denise",
+      "lastInitial": "H.",
+      "isCaptain": true
+    }
+  ]
+}

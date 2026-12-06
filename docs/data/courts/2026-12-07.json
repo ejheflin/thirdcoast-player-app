@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-07",
+  "slots": [
+    {
+      "time": "18:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8271342,
+              "teamName": "5. Joann L. and Jacob W."
+            },
+            {
+              "teamId": 8282267,
+              "teamName": "7. Jordan W. and Hector T."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8287102,
+              "teamName": "2. Ebonie B. and Jose C."
+            },
+            {
+              "teamId": 8268449,
+              "teamName": "3. Holli D. and Dan L."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8286778,
+              "teamName": "1. Denise H. and Gary C."
+            },
+            {
+              "teamId": 8270151,
+              "teamName": "6. Jodie N. and Joel G."
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8265651,
+              "teamName": "1. Caroline J. and Mark J."
+            },
+            {
+              "teamId": 8275909,
+              "teamName": "3. Helen L. and George C."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8276196,
+              "teamName": "2. Ellie B. and Matt G."
+            },
+            {
+              "teamId": 8276474,
+              "teamName": "4. Emily R. and Dreco S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8268449,
+              "teamName": "3. Holli D. and Dan L."
+            },
+            {
+              "teamId": 8271342,
+              "teamName": "5. Joann L. and Jacob W."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8287102,
+              "teamName": "2. Ebonie B. and Jose C."
+            },
+            {
+              "teamId": 8270151,
+              "teamName": "6. Jodie N. and Joel G."
+            }
+          ]
+        },
+        {
+          "court": 3,
+          "courtName": "Court 3",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8286778,
+              "teamName": "1. Denise H. and Gary C."
+            },
+            {
+              "teamId": 8282267,
+              "teamName": "7. Jordan W. and Hector T."
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8265651,
+              "teamName": "1. Caroline J. and Mark J."
+            },
+            {
+              "teamId": 8276474,
+              "teamName": "4. Emily R. and Dreco S."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8276196,
+              "teamName": "2. Ellie B. and Matt G."
+            },
+            {
+              "teamId": 8275909,
+              "teamName": "3. Helen L. and George C."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8276706,
+              "teamName": "4. Jenny S. and Nate G."
+            },
+            {
+              "teamId": 8283348,
+              "teamName": "9. Stephanie G. and Joshua B."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8276262,
+              "teamName": "8. Kim M. and Isa T."
+            },
+            {
+              "teamId": 8279216,
+              "teamName": "10. Vanessa M. and Miguel M."
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8268207,
+              "teamName": "5. Olivia E. and Jason O."
+            },
+            {
+              "teamId": 8271662,
+              "teamName": "6. Sydney Z. and Manny A."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8272139,
+              "teamName": "7. Sarah U. and Josman R."
+            },
+            {
+              "teamId": 8271660,
+              "teamName": "8. Taylor P. and Carson S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time": "21:30",
+      "courts": [
+        {
+          "court": 1,
+          "courtName": "Court 1",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8276706,
+              "teamName": "4. Jenny S. and Nate G."
+            },
+            {
+              "teamId": 8279216,
+              "teamName": "10. Vanessa M. and Miguel M."
+            }
+          ]
+        },
+        {
+          "court": 2,
+          "courtName": "Court 2",
+          "programId": 5235336,
+          "programName": "Monday Coed 2s B Mini League",
+          "teams": [
+            {
+              "teamId": 8276262,
+              "teamName": "8. Kim M. and Isa T."
+            },
+            {
+              "teamId": 8283348,
+              "teamName": "9. Stephanie G. and Joshua B."
+            }
+          ]
+        },
+        {
+          "court": 6,
+          "courtName": "Court 6",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8268207,
+              "teamName": "5. Olivia E. and Jason O."
+            },
+            {
+              "teamId": 8271660,
+              "teamName": "8. Taylor P. and Carson S."
+            }
+          ]
+        },
+        {
+          "court": 7,
+          "courtName": "Court 7",
+          "programId": 5235338,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teams": [
+            {
+              "teamId": 8271662,
+              "teamName": "6. Sydney Z. and Manny A."
+            },
+            {
+              "teamId": 8272139,
+              "teamName": "7. Sarah U. and Josman R."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8283348,
+  "teamName": "9. Stephanie G. and Joshua B.",
+  "players": [
+    {
+      "userId": 18312439,
+      "firstName": "Joshua",
+      "lastInitial": "B.",
+      "isCaptain": true
+    },
+    {
+      "userId": 49848064,
+      "firstName": "Stephanie",
+      "lastInitial": "G.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -74,6 +74,12 @@
       "teamId": 8160252,
       "teamName": "7. Kim M. and Travis B.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235336,
+      "teamId": 8276262,
+      "teamName": "8. Kim M. and Isa T.",
+      "isCaptain": true
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "programId": 5235338,
+  "teamId": 8265651,
+  "teamName": "1. Caroline J. and Mark J.",
+  "players": [
+    {
+      "userId": 22297144,
+      "firstName": "Caroline",
+      "lastInitial": "J.",
+      "isCaptain": false
+    },
+    {
+      "userId": 23555404,
+      "firstName": "Mark",
+      "lastInitial": "J.",
+      "isCaptain": true
+    }
+  ]
+}

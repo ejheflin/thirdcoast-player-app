@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8276262,
+  "teamName": "8. Kim M. and Isa T.",
+  "players": [
+    {
+      "userId": 29916075,
+      "firstName": "Kim",
+      "lastInitial": "M.",
+      "isCaptain": true
+    },
+    {
+      "userId": 14646004,
+      "firstName": "isa",
+      "lastInitial": "T.",
+      "isCaptain": false
+    }
+  ]
+}

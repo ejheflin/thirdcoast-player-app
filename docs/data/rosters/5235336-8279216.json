@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8279216,
+  "teamName": "10. Vanessa M. and Miguel M.",
+  "players": [
+    {
+      "userId": 58696742,
+      "firstName": "Vanessa",
+      "lastInitial": "M.",
+      "isCaptain": false
+    },
+    {
+      "userId": 58686396,
+      "firstName": "Miguel",
+      "lastInitial": "M.",
+      "isCaptain": true
+    }
+  ]
+}

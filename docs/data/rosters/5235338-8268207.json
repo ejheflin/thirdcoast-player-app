@@ -1,0 +1,19 @@
+{
+  "programId": 5235338,
+  "teamId": 8268207,
+  "teamName": "5. Olivia E. and Jason O.",
+  "players": [
+    {
+      "userId": 45979100,
+      "firstName": "Olivia",
+      "lastInitial": "E.",
+      "isCaptain": false
+    },
+    {
+      "userId": 45935439,
+      "firstName": "Jason",
+      "lastInitial": "O.",
+      "isCaptain": true
+    }
+  ]
+}

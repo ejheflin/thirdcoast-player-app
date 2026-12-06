@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8282267,
+  "teamName": "7. Jordan W. and Hector T.",
+  "players": [
+    {
+      "userId": 54407533,
+      "firstName": "Hector",
+      "lastInitial": "T.",
+      "isCaptain": true
+    },
+    {
+      "userId": 41062593,
+      "firstName": "Jordan",
+      "lastInitial": "W.",
+      "isCaptain": false
+    }
+  ]
+}

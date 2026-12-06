@@ -1,0 +1,173 @@
+{
+  "programId": 5235338,
+  "teams": {
+    "8265651": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8265651,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "1. Caroline J. and Mark J.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 1,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8268207": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8268207,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "5. Olivia E. and Jason O.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 2,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8271660": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8271660,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "8. Taylor P. and Carson S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 3,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8271662": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8271662,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "6. Sydney Z. and Manny A.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 4,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8272139": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8272139,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "7. Sarah U. and Josman R.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 5,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8275909": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8275909,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "3. Helen L. and George C.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 6,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8276196": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8276196,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "2. Ellie B. and Matt G.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 7,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8276474": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235338,
+          "teamId": 8276474,
+          "programName": "Monday Coed 2s BB Mini League",
+          "teamName": "4. Emily R. and Dreco S.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 8,
+          "teamCount": 8,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

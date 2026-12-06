@@ -1,0 +1,215 @@
+{
+  "programId": 5235336,
+  "teams": {
+    "8268449": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8268449,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "3. Holli D. and Dan L.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 1,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8270151": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8270151,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "6. Jodie N. and Joel G.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 2,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8271342": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8271342,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "5. Joann L. and Jacob W.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 3,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8276262": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8276262,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "8. Kim M. and Isa T.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 4,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8276706": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8276706,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "4. Jenny S. and Nate G.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 5,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8279216": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8279216,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "10. Vanessa M. and Miguel M.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 6,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8282267": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8282267,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "7. Jordan W. and Hector T.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 7,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8283348": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8283348,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "9. Stephanie G. and Joshua B.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 8,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8286778": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8286778,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "1. Denise H. and Gary C.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 9,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8287102": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235336,
+          "teamId": 8287102,
+          "programName": "Monday Coed 2s B Mini League",
+          "teamName": "2. Ebonie B. and Jose C.",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 10,
+          "teamCount": 10,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

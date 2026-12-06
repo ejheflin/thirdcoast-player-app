@@ -86,6 +86,12 @@
       "teamId": 8245448,
       "teamName": "8. Gary C. and Chris H.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235336,
+      "teamId": 8286778,
+      "teamName": "1. Denise H. and Gary C.",
+      "isCaptain": false
     }
   ]
 }

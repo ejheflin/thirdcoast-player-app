@@ -1,0 +1,19 @@
+{
+  "programId": 5235338,
+  "teamId": 8275909,
+  "teamName": "3. Helen L. and George C.",
+  "players": [
+    {
+      "userId": 14772262,
+      "firstName": "George",
+      "lastInitial": "C.",
+      "isCaptain": true
+    },
+    {
+      "userId": 49869006,
+      "firstName": "Helen",
+      "lastInitial": "L.",
+      "isCaptain": false
+    }
+  ]
+}

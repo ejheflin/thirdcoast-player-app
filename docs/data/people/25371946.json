@@ -152,6 +152,12 @@
       "teamId": 8243715,
       "teamName": "2. Dreco S. and Harrison S.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235338,
+      "teamId": 8276474,
+      "teamName": "4. Emily R. and Dreco S.",
+      "isCaptain": false
     }
   ]
 }

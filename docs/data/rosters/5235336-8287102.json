@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8287102,
+  "teamName": "2. Ebonie B. and Jose C.",
+  "players": [
+    {
+      "userId": 59406658,
+      "firstName": "Ebonie",
+      "lastInitial": "B.",
+      "isCaptain": false
+    },
+    {
+      "userId": 59406444,
+      "firstName": "Jose",
+      "lastInitial": "C.",
+      "isCaptain": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "programId": 5235338,
+  "teamId": 8271662,
+  "teamName": "6. Sydney Z. and Manny A.",
+  "players": [
+    {
+      "userId": 29603115,
+      "firstName": "Manny",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 46867934,
+      "firstName": "Sydney",
+      "lastInitial": "Z.",
+      "isCaptain": true
+    }
+  ]
+}

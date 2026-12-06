@@ -44,6 +44,12 @@
       "teamId": 8271553,
       "teamName": "9. Tiffany S. and Carson S.",
       "isCaptain": false
+    },
+    {
+      "programId": 5235338,
+      "teamId": 8271660,
+      "teamName": "8. Taylor P. and Carson S.",
+      "isCaptain": true
     }
   ]
 }

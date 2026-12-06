@@ -1,0 +1,19 @@
+{
+  "programId": 5235336,
+  "teamId": 8270151,
+  "teamName": "6. Jodie N. and Joel G.",
+  "players": [
+    {
+      "userId": 45960347,
+      "firstName": "Joel",
+      "lastInitial": "G.",
+      "isCaptain": false
+    },
+    {
+      "userId": 49879219,
+      "firstName": "Jodie",
+      "lastInitial": "N.",
+      "isCaptain": true
+    }
+  ]
+}

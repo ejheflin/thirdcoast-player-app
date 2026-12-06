@@ -8,11 +8,31 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
+UID:14734047-22933984@thirdcoast
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T003000Z
+DTEND:20261208T013000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Jodie N. and Joel G.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 3 · Monday Coed 2s B Mini League\nteam.html?team=8270151
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734050-22933984@thirdcoast
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T013000Z
+DTEND:20261208T023000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Jordan W. and Hector T.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 3 · Monday Coed 2s B Mini League\nteam.html?team=8282267
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
 UID:14503572-22933984@thirdcoast
 DTSTAMP:20261210T000000Z
 DTSTART:20261210T003000Z
 DTEND:20261210T013000Z
-SUMMARY:vs Riley W. and Jacob W.
+SUMMARY:Wednesday Mens 2s AA Mini League — vs Riley W. and Jacob W.
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 1 · Wednesday Mens 2s AA Mini League\nteam.html?team=824
  3033&program=5221493
@@ -22,9 +42,89 @@ UID:14503573-22933984@thirdcoast
 DTSTAMP:20261210T000000Z
 DTSTART:20261210T013000Z
 DTEND:20261210T023000Z
-SUMMARY:vs Nate G. and Zach B.
+SUMMARY:Wednesday Mens 2s AA Mini League — vs Nate G. and Zach B.
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 6 · Wednesday Mens 2s AA Mini League\nteam.html?team=824
  5277&program=5221493
+END:VEVENT
+BEGIN:VEVENT
+UID:14734061-22933984@thirdcoast
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T023000Z
+DTEND:20261215T033000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Holli D. and Dan L.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 1 · Monday Coed 2s B Mini League\nteam.html?team=8268449
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734064-22933984@thirdcoast
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T033000Z
+DTEND:20261215T043000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Ebonie B. and Jose C.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 2 · Monday Coed 2s B Mini League\nteam.html?team=8287102
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734071-22933984@thirdcoast
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T023000Z
+DTEND:20261222T033000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Stephanie G. and Joshua B.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 1 · Monday Coed 2s B Mini League\nteam.html?team=8283348
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734073-22933984@thirdcoast
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T033000Z
+DTEND:20261222T043000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Joann L. and Jacob W.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 1 · Monday Coed 2s B Mini League\nteam.html?team=8271342
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734076-22933984@thirdcoast
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T003000Z
+DTEND:20270105T013000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Kim M. and Isa T.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 2 · Monday Coed 2s B Mini League\nteam.html?team=8276262
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734078-22933984@thirdcoast
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T013000Z
+DTEND:20270105T023000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Jenny S. and Nate G.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 1 · Monday Coed 2s B Mini League\nteam.html?team=8276706
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734085-22933984@thirdcoast
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T003000Z
+DTEND:20270112T013000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Kim M. and Isa T.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 1 · Monday Coed 2s B Mini League\nteam.html?team=8276262
+ &program=5235336
+END:VEVENT
+BEGIN:VEVENT
+UID:14734090-22933984@thirdcoast
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T013000Z
+DTEND:20270112T023000Z
+SUMMARY:Monday Coed 2s B Mini League — vs Vanessa M. and Miguel M.
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 3 · Monday Coed 2s B Mini League\nteam.html?team=8279216
+ &program=5235336
 END:VEVENT
 END:VCALENDAR

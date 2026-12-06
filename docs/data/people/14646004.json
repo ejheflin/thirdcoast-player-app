@@ -146,6 +146,12 @@
       "teamId": 8271604,
       "teamName": "6. Mili V. and Isa T.",
       "isCaptain": true
+    },
+    {
+      "programId": 5235336,
+      "teamId": 8276262,
+      "teamName": "8. Kim M. and Isa T.",
+      "isCaptain": false
     }
   ]
 }

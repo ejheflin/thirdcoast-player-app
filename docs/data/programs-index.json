@@ -46,5 +46,11 @@
     "programName": "Wednesday Mens 2s AA Mini League",
     "state": "LIVE",
     "endDate": null
+  },
+  {
+    "programId": 5253525,
+    "programName": "Wednesday Womens 2s Mini League",
+    "state": "UPCOMING",
+    "endDate": null
   }
 ]
