@@ -1,6 +1,7 @@
 {
   "userId": 53316618,
   "firstName": "Maddie",
+  "lastInitial": "M.",
   "appearances": [
     {
       "programId": 4770452,
@@ -12,6 +13,12 @@
       "programId": 4872969,
       "teamId": 7804770,
       "teamName": "5. JSPR (Sarah F.)",
+      "isCaptain": false
+    },
+    {
+      "programId": 5235340,
+      "teamId": 8286826,
+      "teamName": "6. space JAM (Ali F.)",
       "isCaptain": false
     }
   ]

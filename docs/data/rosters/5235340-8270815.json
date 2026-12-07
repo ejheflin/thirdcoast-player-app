@@ -8,6 +8,12 @@
       "firstName": "Heather",
       "lastInitial": "B.",
       "isCaptain": true
+    },
+    {
+      "userId": 53529639,
+      "firstName": "Phil",
+      "lastInitial": "M.",
+      "isCaptain": false
     }
   ]
 }

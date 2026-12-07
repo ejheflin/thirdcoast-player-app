@@ -8,6 +8,18 @@
       "firstName": "Ali",
       "lastInitial": "F.",
       "isCaptain": true
+    },
+    {
+      "userId": 54426683,
+      "firstName": "Jacob",
+      "lastInitial": "J.",
+      "isCaptain": false
+    },
+    {
+      "userId": 53316618,
+      "firstName": "Maddie",
+      "lastInitial": "M.",
+      "isCaptain": false
     }
   ]
 }

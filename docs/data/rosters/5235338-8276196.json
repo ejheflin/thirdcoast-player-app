@@ -4,6 +4,12 @@
   "teamName": "2. Ellie B. and Matt G.",
   "players": [
     {
+      "userId": 55428638,
+      "firstName": "Ellie",
+      "lastInitial": "B.",
+      "isCaptain": false
+    },
+    {
       "userId": 37927784,
       "firstName": "Matt",
       "lastInitial": "G.",
