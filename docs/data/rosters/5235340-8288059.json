@@ -1,0 +1,19 @@
+{
+  "programId": 5235340,
+  "teamId": 8288059,
+  "teamName": "1. Crab (Collin W.)",
+  "players": [
+    {
+      "userId": 51263976,
+      "firstName": "Collin",
+      "lastInitial": "S.",
+      "isCaptain": true
+    },
+    {
+      "userId": 53573868,
+      "firstName": "Kennedy",
+      "lastInitial": "S.",
+      "isCaptain": false
+    }
+  ]
+}

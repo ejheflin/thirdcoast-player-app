@@ -26,6 +26,12 @@
       "teamId": 7900996,
       "teamName": "8. Net Ninjas (Katelyn M.)",
       "isCaptain": false
+    },
+    {
+      "programId": 5235340,
+      "teamId": 8286826,
+      "teamName": "6. space JAM (Ali F.)",
+      "isCaptain": true
     }
   ]
 }

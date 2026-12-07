@@ -1,0 +1,25 @@
+{
+  "programId": 5235340,
+  "teamId": 8264323,
+  "teamName": "2. Goose Bumps (Daphne D.)",
+  "players": [
+    {
+      "userId": 14668864,
+      "firstName": "Daphne",
+      "lastInitial": "D.",
+      "isCaptain": true
+    },
+    {
+      "userId": 35491195,
+      "firstName": "Sean",
+      "lastInitial": "M.",
+      "isCaptain": false
+    },
+    {
+      "userId": 49887623,
+      "firstName": "Christina",
+      "lastInitial": "Z.",
+      "isCaptain": false
+    }
+  ]
+}

@@ -56,6 +56,12 @@
       "teamId": 7569992,
       "teamName": "5. Sets Pistols (Christina Z.)",
       "isCaptain": true
+    },
+    {
+      "programId": 5235340,
+      "teamId": 8264323,
+      "teamName": "2. Goose Bumps (Daphne D.)",
+      "isCaptain": false
     }
   ]
 }

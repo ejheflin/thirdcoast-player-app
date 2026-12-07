@@ -1,0 +1,19 @@
+{
+  "programId": 5235340,
+  "teamId": 8263919,
+  "teamName": "3. May the Spike Be With You (Ash C.)",
+  "players": [
+    {
+      "userId": 21231646,
+      "firstName": "Ash",
+      "lastInitial": "C.",
+      "isCaptain": true
+    },
+    {
+      "userId": 14672281,
+      "firstName": "Brian",
+      "lastInitial": "R.",
+      "isCaptain": false
+    }
+  ]
+}

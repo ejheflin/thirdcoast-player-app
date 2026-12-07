@@ -1,0 +1,131 @@
+{
+  "programId": 5235340,
+  "teams": {
+    "8263919": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8263919,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "3. May the Spike Be With You (Ash C.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 1,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8264323": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8264323,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "2. Goose Bumps (Daphne D.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 2,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8270815": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8270815,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "5. Respect Your Elders (Heather B.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 3,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8282876": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8282876,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "4. Plot Twist Princess (Donald P.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 4,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8286826": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8286826,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "6. space JAM (Ali F.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 5,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    },
+    "8288059": {
+      "seasons": 1,
+      "move": null,
+      "from": null,
+      "history": [
+        {
+          "programId": 5235340,
+          "teamId": 8288059,
+          "programName": "Monday Coed 3s B Mini League",
+          "teamName": "1. Crab (Collin W.)",
+          "endDate": null,
+          "level": null,
+          "move": null,
+          "position": 6,
+          "teamCount": 6,
+          "wins": 0,
+          "losses": 0,
+          "ties": 0
+        }
+      ]
+    }
+  }
+}

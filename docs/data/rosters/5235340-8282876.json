@@ -1,0 +1,25 @@
+{
+  "programId": 5235340,
+  "teamId": 8282876,
+  "teamName": "4. Plot Twist Princess (Donald P.)",
+  "players": [
+    {
+      "userId": 59356618,
+      "firstName": "Brandon",
+      "lastInitial": "A.",
+      "isCaptain": false
+    },
+    {
+      "userId": 45244686,
+      "firstName": "Donald",
+      "lastInitial": "P.",
+      "isCaptain": true
+    },
+    {
+      "userId": 39325206,
+      "firstName": "Mica",
+      "lastInitial": "R.",
+      "isCaptain": false
+    }
+  ]
+}

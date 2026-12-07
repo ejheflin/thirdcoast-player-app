@@ -8,11 +8,31 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
+UID:14735739-59356618@thirdcoast
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T003000Z
+DTEND:20261208T013000Z
+SUMMARY:Monday Coed 3s B Mini League — vs May the Spike Be With You
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Monday Coed 3s B Mini League\nteam.html?team=8263919
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735741-59356618@thirdcoast
+DTSTAMP:20261208T000000Z
+DTSTART:20261208T013000Z
+DTEND:20261208T023000Z
+SUMMARY:Monday Coed 3s B Mini League — vs space JAM
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Monday Coed 3s B Mini League\nteam.html?team=8286826
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
 UID:14711408-59356618@thirdcoast
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T023000Z
 DTEND:20261211T033000Z
-SUMMARY:vs Just The Tips
+SUMMARY:Thursday Coed 4s B Mini League — vs Just The Tips
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82809
  05&program=5235146
@@ -22,17 +42,37 @@ UID:14711409-59356618@thirdcoast
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T033000Z
 DTEND:20261211T043000Z
-SUMMARY:vs Charlie’s Angels
+SUMMARY:Thursday Coed 4s B Mini League — vs Charlie’s Angels
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82635
  14&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14735745-59356618@thirdcoast
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T003000Z
+DTEND:20261215T013000Z
+SUMMARY:Monday Coed 3s B Mini League — vs space JAM
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Monday Coed 3s B Mini League\nteam.html?team=8286826
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735748-59356618@thirdcoast
+DTSTAMP:20261215T000000Z
+DTSTART:20261215T013000Z
+DTEND:20261215T023000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Respect Your Elders
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Monday Coed 3s B Mini League\nteam.html?team=8270815
+ &program=5235340
 END:VEVENT
 BEGIN:VEVENT
 UID:14711412-59356618@thirdcoast
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T003000Z
 DTEND:20261218T013000Z
-SUMMARY:vs Notorious D.I.G.
+SUMMARY:Thursday Coed 4s B Mini League — vs Notorious D.I.G.
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82814
  15&program=5235146
@@ -42,17 +82,57 @@ UID:14711414-59356618@thirdcoast
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T013000Z
 DTEND:20261218T023000Z
-SUMMARY:vs Injured Reserve!!
+SUMMARY:Thursday Coed 4s B Mini League — vs Injured Reserve!!
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82668
  49&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14735749-59356618@thirdcoast
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T003000Z
+DTEND:20261222T013000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Respect Your Elders
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Monday Coed 3s B Mini League\nteam.html?team=8270815
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735753-59356618@thirdcoast
+DTSTAMP:20261222T000000Z
+DTSTART:20261222T013000Z
+DTEND:20261222T023000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Goose Bumps
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Monday Coed 3s B Mini League\nteam.html?team=8264323
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735757-59356618@thirdcoast
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T003000Z
+DTEND:20270105T013000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Goose Bumps
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 8 · Monday Coed 3s B Mini League\nteam.html?team=8264323
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735758-59356618@thirdcoast
+DTSTAMP:20270105T000000Z
+DTSTART:20270105T013000Z
+DTEND:20270105T023000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Crab
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 4 · Monday Coed 3s B Mini League\nteam.html?team=8288059
+ &program=5235340
 END:VEVENT
 BEGIN:VEVENT
 UID:14711420-59356618@thirdcoast
 DTSTAMP:20270108T000000Z
 DTSTART:20270108T003000Z
 DTEND:20270108T013000Z
-SUMMARY:vs The Noel-It-Alls
+SUMMARY:Thursday Coed 4s B Mini League — vs The Noel-It-Alls
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82613
  32&program=5235146
@@ -62,17 +142,37 @@ UID:14711421-59356618@thirdcoast
 DTSTAMP:20270108T000000Z
 DTSTART:20270108T013000Z
 DTEND:20270108T023000Z
-SUMMARY:vs Ho Ho Hold My Beer
+SUMMARY:Thursday Coed 4s B Mini League — vs Ho Ho Hold My Beer
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82615
  16&program=5235146
+END:VEVENT
+BEGIN:VEVENT
+UID:14735762-59356618@thirdcoast
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T003000Z
+DTEND:20270112T013000Z
+SUMMARY:Monday Coed 3s B Mini League — vs Crab
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Monday Coed 3s B Mini League\nteam.html?team=8288059
+ &program=5235340
+END:VEVENT
+BEGIN:VEVENT
+UID:14735765-59356618@thirdcoast
+DTSTAMP:20270112T000000Z
+DTSTART:20270112T013000Z
+DTEND:20270112T023000Z
+SUMMARY:Monday Coed 3s B Mini League — vs May the Spike Be With You
+LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
+DESCRIPTION:Court 5 · Monday Coed 3s B Mini League\nteam.html?team=8263919
+ &program=5235340
 END:VEVENT
 BEGIN:VEVENT
 UID:14711427-59356618@thirdcoast
 DTSTAMP:20270115T000000Z
 DTSTART:20270115T003000Z
 DTEND:20270115T013000Z
-SUMMARY:vs Sandy Patch Kids
+SUMMARY:Thursday Coed 4s B Mini League — vs Sandy Patch Kids
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 4 · Thursday Coed 4s B Mini League\nteam.html?team=82723
  92&program=5235146
@@ -82,7 +182,7 @@ UID:14711430-59356618@thirdcoast
 DTSTAMP:20270115T000000Z
 DTSTART:20270115T013000Z
 DTEND:20270115T023000Z
-SUMMARY:vs Charlie’s Angels
+SUMMARY:Thursday Coed 4s B Mini League — vs Charlie’s Angels
 LOCATION:Third Coast Volleyball\, 5652 Forney Dr\, Houston\, TX 77036
 DESCRIPTION:Court 5 · Thursday Coed 4s B Mini League\nteam.html?team=82635
  14&program=5235146

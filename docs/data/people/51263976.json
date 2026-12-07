@@ -1,7 +1,7 @@
 {
   "userId": 51263976,
   "firstName": "Collin",
-  "lastInitial": "W.",
+  "lastInitial": "S.",
   "appearances": [
     {
       "programId": 5050413,
@@ -91,6 +91,12 @@
       "programId": 4976996,
       "teamId": 7903162,
       "teamName": "2. Blake’s Beaches (Collin W.)",
+      "isCaptain": true
+    },
+    {
+      "programId": 5235340,
+      "teamId": 8288059,
+      "teamName": "1. Crab (Collin W.)",
       "isCaptain": true
     }
   ]

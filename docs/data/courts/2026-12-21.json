@@ -53,6 +53,38 @@
           ]
         },
         {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8282876,
+              "teamName": "4. Plot Twist Princess (Donald P.)"
+            },
+            {
+              "teamId": 8270815,
+              "teamName": "5. Respect Your Elders (Heather B.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8288059,
+              "teamName": "1. Crab (Collin W.)"
+            },
+            {
+              "teamId": 8264323,
+              "teamName": "2. Goose Bumps (Daphne D.)"
+            }
+          ]
+        },
+        {
           "court": 6,
           "courtName": "Court 6",
           "programId": 5235338,
@@ -81,6 +113,22 @@
             {
               "teamId": 8272139,
               "teamName": "7. Sarah U. and Josman R."
+            }
+          ]
+        },
+        {
+          "court": 8,
+          "courtName": "Court 8",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8263919,
+              "teamName": "3. May the Spike Be With You (Ash C.)"
+            },
+            {
+              "teamId": 8286826,
+              "teamName": "6. space JAM (Ali F.)"
             }
           ]
         }
@@ -138,6 +186,38 @@
           ]
         },
         {
+          "court": 4,
+          "courtName": "Court 4",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8288059,
+              "teamName": "1. Crab (Collin W.)"
+            },
+            {
+              "teamId": 8263919,
+              "teamName": "3. May the Spike Be With You (Ash C.)"
+            }
+          ]
+        },
+        {
+          "court": 5,
+          "courtName": "Court 5",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8264323,
+              "teamName": "2. Goose Bumps (Daphne D.)"
+            },
+            {
+              "teamId": 8282876,
+              "teamName": "4. Plot Twist Princess (Donald P.)"
+            }
+          ]
+        },
+        {
           "court": 6,
           "courtName": "Court 6",
           "programId": 5235338,
@@ -166,6 +246,22 @@
             {
               "teamId": 8268207,
               "teamName": "5. Olivia E. and Jason O."
+            }
+          ]
+        },
+        {
+          "court": 8,
+          "courtName": "Court 8",
+          "programId": 5235340,
+          "programName": "Monday Coed 3s B Mini League",
+          "teams": [
+            {
+              "teamId": 8270815,
+              "teamName": "5. Respect Your Elders (Heather B.)"
+            },
+            {
+              "teamId": 8286826,
+              "teamName": "6. space JAM (Ali F.)"
             }
           ]
         }
