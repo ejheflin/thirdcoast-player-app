@@ -4,48 +4,48 @@
   "rows": [
     {
       "position": 1,
-      "teamId": 8265651,
-      "teamName": "1. Caroline J. and Mark J.",
-      "gamesPlayed": 0,
-      "wins": 0,
+      "teamId": 8271662,
+      "teamName": "6. Sydney Z. and Manny A.",
+      "gamesPlayed": 1,
+      "wins": 1,
       "losses": 0,
       "ties": 0,
-      "points": 0
+      "points": 2
     },
     {
       "position": 2,
-      "teamId": 8268207,
-      "teamName": "5. Olivia E. and Jason O.",
-      "gamesPlayed": 0,
+      "teamId": 8271660,
+      "teamName": "8. Taylor P. and Carson S.",
+      "gamesPlayed": 2,
       "wins": 0,
       "losses": 0,
-      "ties": 0,
-      "points": 0
+      "ties": 2,
+      "points": 2
     },
     {
       "position": 3,
-      "teamId": 8271660,
-      "teamName": "8. Taylor P. and Carson S.",
-      "gamesPlayed": 0,
+      "teamId": 8272139,
+      "teamName": "7. Sarah U. and Josman R.",
+      "gamesPlayed": 1,
       "wins": 0,
       "losses": 0,
-      "ties": 0,
-      "points": 0
+      "ties": 1,
+      "points": 1
     },
     {
       "position": 4,
-      "teamId": 8271662,
-      "teamName": "6. Sydney Z. and Manny A.",
-      "gamesPlayed": 0,
+      "teamId": 8268207,
+      "teamName": "5. Olivia E. and Jason O.",
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0
+      "losses": 1,
+      "ties": 1,
+      "points": 1
     },
     {
       "position": 5,
-      "teamId": 8272139,
-      "teamName": "7. Sarah U. and Josman R.",
+      "teamId": 8265651,
+      "teamName": "1. Caroline J. and Mark J.",
       "gamesPlayed": 0,
       "wins": 0,
       "losses": 0,

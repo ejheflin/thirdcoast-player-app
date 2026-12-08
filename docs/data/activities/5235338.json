@@ -1,4 +1,59 @@
 {
   "programId": 5235338,
-  "games": []
+  "games": [
+    {
+      "activityId": 14733977,
+      "date": "2026-12-07",
+      "teams": [
+        {
+          "teamId": 8271662,
+          "teamName": "6. Sydney Z. and Manny A.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8268207,
+          "teamName": "5. Olivia E. and Jason O.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14733978,
+      "date": "2026-12-07",
+      "teams": [
+        {
+          "teamId": 8271660,
+          "teamName": "8. Taylor P. and Carson S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8272139,
+          "teamName": "7. Sarah U. and Josman R.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14733979,
+      "date": "2026-12-07",
+      "teams": [
+        {
+          "teamId": 8268207,
+          "teamName": "5. Olivia E. and Jason O.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271660,
+          "teamName": "8. Taylor P. and Carson S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    }
+  ]
 }
