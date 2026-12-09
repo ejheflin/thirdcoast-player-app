@@ -4,6 +4,16 @@
   "rows": [
     {
       "position": 1,
+      "teamId": 8276196,
+      "teamName": "2. Ellie B. and Matt G.",
+      "gamesPlayed": 2,
+      "wins": 2,
+      "losses": 0,
+      "ties": 0,
+      "points": 4
+    },
+    {
+      "position": 2,
       "teamId": 8271662,
       "teamName": "6. Sydney Z. and Manny A.",
       "gamesPlayed": 1,
@@ -13,7 +23,7 @@
       "points": 2
     },
     {
-      "position": 2,
+      "position": 3,
       "teamId": 8271660,
       "teamName": "8. Taylor P. and Carson S.",
       "gamesPlayed": 2,
@@ -23,7 +33,7 @@
       "points": 2
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 8265651,
       "teamName": "1. Caroline J. and Mark J.",
       "gamesPlayed": 2,
@@ -33,7 +43,7 @@
       "points": 2
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 8272139,
       "teamName": "7. Sarah U. and Josman R.",
       "gamesPlayed": 1,
@@ -43,7 +53,7 @@
       "points": 1
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 8268207,
       "teamName": "5. Olivia E. and Jason O.",
       "gamesPlayed": 2,
@@ -53,34 +63,24 @@
       "points": 1
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": 8275909,
       "teamName": "3. Helen L. and George C.",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 0,
-      "ties": 1,
-      "points": 1
-    },
-    {
-      "position": 7,
-      "teamId": 8276474,
-      "teamName": "4. Emily R. and Dreco S.",
-      "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 1,
       "points": 1
     },
     {
       "position": 8,
-      "teamId": 8276196,
-      "teamName": "2. Ellie B. and Matt G.",
-      "gamesPlayed": 0,
+      "teamId": 8276474,
+      "teamName": "4. Emily R. and Dreco S.",
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0
+      "losses": 1,
+      "ties": 1,
+      "points": 1
     }
   ]
 }
