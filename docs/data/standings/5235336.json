@@ -14,6 +14,16 @@
     },
     {
       "position": 2,
+      "teamId": 8271342,
+      "teamName": "5. Joann L. and Jacob W.",
+      "gamesPlayed": 2,
+      "wins": 2,
+      "losses": 0,
+      "ties": 0,
+      "points": 4
+    },
+    {
+      "position": 3,
       "teamId": 8276262,
       "teamName": "8. Kim M. and Isa T.",
       "gamesPlayed": 2,
@@ -23,7 +33,7 @@
       "points": 3
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 8286778,
       "teamName": "1. Denise H. and Gary C.",
       "gamesPlayed": 2,
@@ -33,17 +43,17 @@
       "points": 1
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 8282267,
       "teamName": "7. Jordan W. and Hector T.",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 1,
       "points": 1
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 8283348,
       "teamName": "9. Stephanie G. and Joshua B.",
       "gamesPlayed": 1,
@@ -53,22 +63,12 @@
       "points": 1
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": 8268449,
       "teamName": "3. Holli D. and Dan L.",
-      "gamesPlayed": 0,
+      "gamesPlayed": 1,
       "wins": 0,
-      "losses": 0,
-      "ties": 0,
-      "points": 0
-    },
-    {
-      "position": 7,
-      "teamId": 8271342,
-      "teamName": "5. Joann L. and Jacob W.",
-      "gamesPlayed": 0,
-      "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 0,
       "points": 0
     },

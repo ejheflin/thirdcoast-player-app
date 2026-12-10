@@ -90,6 +90,24 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14711400,
+      "date": "2026-12-03",
+      "teams": [
+        {
+          "teamId": 8277066,
+          "teamName": "6. Positivity (Donald P.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8261332,
+          "teamName": "8. The Noel-It-Alls (Sarah F.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
     }
   ]
 }
