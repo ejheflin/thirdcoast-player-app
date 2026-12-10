@@ -200,6 +200,24 @@
       ]
     },
     {
+      "activityId": 14503545,
+      "date": "2026-11-11",
+      "teams": [
+        {
+          "teamId": 8245676,
+          "teamName": "5. Blake C. and Leo Y.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8245277,
+          "teamName": "11. Nate G. and Zach B.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
       "activityId": 14503546,
       "date": "2026-11-18",
       "teams": [
@@ -556,6 +574,186 @@
           "teamName": "3. Eric W. and Brandon W.",
           "result": "loss",
           "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503569,
+      "date": "2026-12-02",
+      "teams": [
+        {
+          "teamId": 8240542,
+          "teamName": "4. Michael G. and Daniel A.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8245676,
+          "teamName": "5. Blake C. and Leo Y.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14503571,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8241620,
+          "teamName": "9. Gordon P. and Harley G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8245277,
+          "teamName": "11. Nate G. and Zach B.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503572,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8243033,
+          "teamName": "7. Riley W. and Jacob W.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8245448,
+          "teamName": "8. Gary C. and Chris H.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503573,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8245448,
+          "teamName": "8. Gary C. and Chris H.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8245277,
+          "teamName": "11. Nate G. and Zach B.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503575,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8241620,
+          "teamName": "9. Gordon P. and Harley G.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8245343,
+          "teamName": "12. Zach P. and Luke S.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503576,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8240542,
+          "teamName": "4. Michael G. and Daniel A.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8243650,
+          "teamName": "6. Rus A. and Ryan S.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14503577,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8240909,
+          "teamName": "3. Eric W. and Brandon W.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8245676,
+          "teamName": "5. Blake C. and Leo Y.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14503578,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8241711,
+          "teamName": "1. Dane R. and Carson S.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8243715,
+          "teamName": "2. Dreco S. and Harrison S.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14503579,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8243715,
+          "teamName": "2. Dreco S. and Harrison S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8245676,
+          "teamName": "5. Blake C. and Leo Y.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14503580,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8241711,
+          "teamName": "1. Dane R. and Carson S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8240542,
+          "teamName": "4. Michael G. and Daniel A.",
+          "result": "draw",
+          "score": 1
         }
       ]
     }

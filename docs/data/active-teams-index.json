@@ -326,6 +326,30 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8245676,
+    "teamName": "5. Blake C. and Leo Y."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8243033,
+    "teamName": "7. Riley W. and Jacob W."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8241620,
+    "teamName": "9. Gordon P. and Harley G."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
+    "teamId": 8240909,
+    "teamName": "3. Eric W. and Brandon W."
+  },
+  {
+    "programId": 5221493,
+    "programName": "Wednesday Mens 2s AA Mini League",
     "teamId": 8243650,
     "teamName": "6. Rus A. and Ryan S."
   },
@@ -338,32 +362,8 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8243033,
-    "teamName": "7. Riley W. and Jacob W."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8240909,
-    "teamName": "3. Eric W. and Brandon W."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
     "teamId": 8241030,
     "teamName": "10. Jason O. and Dom W."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245676,
-    "teamName": "5. Blake C. and Leo Y."
-  },
-  {
-    "programId": 5221493,
-    "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8241620,
-    "teamName": "9. Gordon P. and Harley G."
   },
   {
     "programId": 5221493,
@@ -374,13 +374,13 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245277,
-    "teamName": "11. Nate G. and Zach B."
+    "teamId": 8245448,
+    "teamName": "8. Gary C. and Chris H."
   },
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245448,
-    "teamName": "8. Gary C. and Chris H."
+    "teamId": 8245277,
+    "teamName": "11. Nate G. and Zach B."
   }
 ]
