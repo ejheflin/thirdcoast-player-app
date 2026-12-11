@@ -24,18 +24,18 @@
     },
     {
       "position": 3,
-      "teamId": 8277066,
-      "teamName": "6. Positivity (Donald P.)",
-      "gamesPlayed": 2,
-      "wins": 1,
+      "teamId": 8261332,
+      "teamName": "8. The Noel-It-Alls (Sarah F.)",
+      "gamesPlayed": 3,
+      "wins": 2,
       "losses": 1,
       "ties": 0,
-      "points": 2
+      "points": 4
     },
     {
       "position": 4,
-      "teamId": 8261332,
-      "teamName": "8. The Noel-It-Alls (Sarah F.)",
+      "teamId": 8277066,
+      "teamName": "6. Positivity (Donald P.)",
       "gamesPlayed": 2,
       "wins": 1,
       "losses": 1,
@@ -76,9 +76,9 @@
       "position": 8,
       "teamId": 8281415,
       "teamName": "5. Notorious D.I.G. (Lexi A.)",
-      "gamesPlayed": 1,
+      "gamesPlayed": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
       "points": 0
     }

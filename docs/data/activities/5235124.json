@@ -180,6 +180,78 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713210,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8264710,
+          "teamName": "3. Kylee G. and Jacob W.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8276462,
+          "teamName": "4. Madison P. and Kumar R.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713211,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8271682,
+          "teamName": "8. Sarah U. and Ben S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8262804,
+          "teamName": "10. Vanessa S. and Rudy D.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713213,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8276462,
+          "teamName": "4. Madison P. and Kumar R.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8262804,
+          "teamName": "10. Vanessa S. and Rudy D.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713214,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8271682,
+          "teamName": "8. Sarah U. and Ben S.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8271604,
+          "teamName": "6. Mili V. and Isa T.",
+          "result": "win",
+          "score": 2
+        }
+      ]
     }
   ]
 }

@@ -39,7 +39,7 @@
           "teamCount": 12,
           "wins": 3,
           "losses": 3,
-          "ties": 1
+          "ties": 2
         }
       ]
     },
@@ -144,7 +144,7 @@
           "teamCount": 12,
           "wins": 2,
           "losses": 1,
-          "ties": 3
+          "ties": 4
         }
       ]
     },

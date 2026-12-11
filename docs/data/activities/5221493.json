@@ -756,6 +756,24 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14503581,
+      "date": "2026-12-09",
+      "teams": [
+        {
+          "teamId": 8240909,
+          "teamName": "3. Eric W. and Brandon W.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8243650,
+          "teamName": "6. Rus A. and Ryan S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }

@@ -4,6 +4,16 @@
   "rows": [
     {
       "position": 1,
+      "teamId": 8276462,
+      "teamName": "4. Madison P. and Kumar R.",
+      "gamesPlayed": 4,
+      "wins": 1,
+      "losses": 0,
+      "ties": 3,
+      "points": 5
+    },
+    {
+      "position": 2,
       "teamId": 8261226,
       "teamName": "5. Mary K. and Dane R.",
       "gamesPlayed": 2,
@@ -13,17 +23,17 @@
       "points": 4
     },
     {
-      "position": 2,
-      "teamId": 8276462,
-      "teamName": "4. Madison P. and Kumar R.",
-      "gamesPlayed": 2,
-      "wins": 1,
+      "position": 3,
+      "teamId": 8262804,
+      "teamName": "10. Vanessa S. and Rudy D.",
+      "gamesPlayed": 4,
+      "wins": 0,
       "losses": 0,
-      "ties": 1,
-      "points": 3
+      "ties": 4,
+      "points": 4
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 8275478,
       "teamName": "1. Michelle C. and Josman R.",
       "gamesPlayed": 2,
@@ -33,7 +43,17 @@
       "points": 3
     },
     {
-      "position": 4,
+      "position": 5,
+      "teamId": 8271604,
+      "teamName": "6. Mili V. and Isa T.",
+      "gamesPlayed": 3,
+      "wins": 1,
+      "losses": 1,
+      "ties": 1,
+      "points": 3
+    },
+    {
+      "position": 6,
       "teamId": 8276633,
       "teamName": "2. Holli D. and Matt G.",
       "gamesPlayed": 2,
@@ -43,7 +63,7 @@
       "points": 2
     },
     {
-      "position": 5,
+      "position": 7,
       "teamId": 8271011,
       "teamName": "9. Taylor B. and Luigi H.",
       "gamesPlayed": 2,
@@ -53,44 +73,24 @@
       "points": 2
     },
     {
-      "position": 6,
-      "teamId": 8262804,
-      "teamName": "10. Vanessa S. and Rudy D.",
-      "gamesPlayed": 2,
+      "position": 8,
+      "teamId": 8264710,
+      "teamName": "3. Kylee G. and Jacob W.",
+      "gamesPlayed": 3,
       "wins": 0,
-      "losses": 0,
+      "losses": 1,
       "ties": 2,
       "points": 2
     },
     {
-      "position": 7,
-      "teamId": 8264710,
-      "teamName": "3. Kylee G. and Jacob W.",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 1,
-      "ties": 1,
-      "points": 1
-    },
-    {
-      "position": 8,
+      "position": 9,
       "teamId": 8271682,
       "teamName": "8. Sarah U. and Ben S.",
-      "gamesPlayed": 2,
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 1,
-      "ties": 1,
-      "points": 1
-    },
-    {
-      "position": 9,
-      "teamId": 8271604,
-      "teamName": "6. Mili V. and Isa T.",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 1,
-      "ties": 1,
-      "points": 1
+      "losses": 2,
+      "ties": 2,
+      "points": 2
     },
     {
       "position": 10,
