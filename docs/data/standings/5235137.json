@@ -4,23 +4,23 @@
   "rows": [
     {
       "position": 1,
-      "teamId": 8269622,
-      "teamName": "8. Molly J. and Phil A.",
-      "gamesPlayed": 2,
+      "teamId": 8261091,
+      "teamName": "10. Viktoriya I. and John S.",
+      "gamesPlayed": 4,
       "wins": 2,
       "losses": 0,
-      "ties": 0,
-      "points": 4
+      "ties": 2,
+      "points": 6
     },
     {
       "position": 2,
-      "teamId": 8261091,
-      "teamName": "10. Viktoriya I. and John S.",
-      "gamesPlayed": 2,
+      "teamId": 8269622,
+      "teamName": "8. Molly J. and Phil A.",
+      "gamesPlayed": 3,
       "wins": 2,
       "losses": 0,
-      "ties": 0,
-      "points": 4
+      "ties": 1,
+      "points": 5
     },
     {
       "position": 3,
@@ -34,6 +34,16 @@
     },
     {
       "position": 4,
+      "teamId": 8271430,
+      "teamName": "4. Elaine L. and Eric W.",
+      "gamesPlayed": 4,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "points": 4
+    },
+    {
+      "position": 5,
       "teamId": 8268970,
       "teamName": "5. Jo P. and Bill S.",
       "gamesPlayed": 4,
@@ -43,24 +53,14 @@
       "points": 3
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 8269699,
       "teamName": "3. Danielle F. and Jeff S.",
-      "gamesPlayed": 2,
+      "gamesPlayed": 3,
       "wins": 0,
       "losses": 0,
-      "ties": 2,
-      "points": 2
-    },
-    {
-      "position": 6,
-      "teamId": 8271430,
-      "teamName": "4. Elaine L. and Eric W.",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 0,
-      "ties": 2,
-      "points": 2
+      "ties": 3,
+      "points": 3
     },
     {
       "position": 7,

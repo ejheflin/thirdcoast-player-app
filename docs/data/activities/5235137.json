@@ -216,6 +216,60 @@
           "score": 2
         }
       ]
+    },
+    {
+      "activityId": 14713160,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8269699,
+          "teamName": "3. Danielle F. and Jeff S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271430,
+          "teamName": "4. Elaine L. and Eric W.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713161,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8261091,
+          "teamName": "10. Viktoriya I. and John S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8269622,
+          "teamName": "8. Molly J. and Phil A.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713163,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8271430,
+          "teamName": "4. Elaine L. and Eric W.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8261091,
+          "teamName": "10. Viktoriya I. and John S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
