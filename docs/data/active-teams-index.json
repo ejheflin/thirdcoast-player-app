@@ -266,6 +266,12 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
+    "teamId": 8263514,
+    "teamName": "1. Charlie’s Angels (Jason O.)"
+  },
+  {
+    "programId": 5235146,
+    "programName": "Thursday Coed 4s B Mini League",
     "teamId": 8261516,
     "teamName": "2. Ho Ho Hold My Beer (Annie H.)"
   },
@@ -274,12 +280,6 @@
     "programName": "Thursday Coed 4s B Mini League",
     "teamId": 8266849,
     "teamName": "3. Injured Reserve!! (Joe R.)"
-  },
-  {
-    "programId": 5235146,
-    "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8263514,
-    "teamName": "1. Charlie’s Angels (Jason O.)"
   },
   {
     "programId": 5235146,
@@ -326,14 +326,14 @@
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8245676,
-    "teamName": "5. Blake C. and Leo Y."
+    "teamId": 8243033,
+    "teamName": "7. Riley W. and Jacob W."
   },
   {
     "programId": 5221493,
     "programName": "Wednesday Mens 2s AA Mini League",
-    "teamId": 8243033,
-    "teamName": "7. Riley W. and Jacob W."
+    "teamId": 8245676,
+    "teamName": "5. Blake C. and Leo Y."
   },
   {
     "programId": 5221493,

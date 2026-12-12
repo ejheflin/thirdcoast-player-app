@@ -24,6 +24,16 @@
     },
     {
       "position": 3,
+      "teamId": 8243033,
+      "teamName": "7. Riley W. and Jacob W.",
+      "gamesPlayed": 5,
+      "wins": 4,
+      "losses": 0,
+      "ties": 1,
+      "points": 9
+    },
+    {
+      "position": 4,
       "teamId": 8245676,
       "teamName": "5. Blake C. and Leo Y.",
       "gamesPlayed": 7,
@@ -31,16 +41,6 @@
       "losses": 0,
       "ties": 5,
       "points": 9
-    },
-    {
-      "position": 4,
-      "teamId": 8243033,
-      "teamName": "7. Riley W. and Jacob W.",
-      "gamesPlayed": 4,
-      "wins": 4,
-      "losses": 0,
-      "ties": 0,
-      "points": 8
     },
     {
       "position": 5,
@@ -76,21 +76,21 @@
       "position": 8,
       "teamId": 8245343,
       "teamName": "12. Zach P. and Luke S.",
-      "gamesPlayed": 6,
+      "gamesPlayed": 7,
       "wins": 2,
       "losses": 1,
-      "ties": 3,
-      "points": 7
+      "ties": 4,
+      "points": 8
     },
     {
       "position": 9,
       "teamId": 8241030,
       "teamName": "10. Jason O. and Dom W.",
-      "gamesPlayed": 6,
+      "gamesPlayed": 8,
       "wins": 1,
       "losses": 1,
-      "ties": 4,
-      "points": 6
+      "ties": 6,
+      "points": 8
     },
     {
       "position": 10,
