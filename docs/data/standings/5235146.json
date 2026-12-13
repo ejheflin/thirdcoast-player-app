@@ -54,6 +54,16 @@
     },
     {
       "position": 6,
+      "teamId": 8272392,
+      "teamName": "7. Sandy Patch Kids (Curtis J.)",
+      "gamesPlayed": 3,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0,
+      "points": 2
+    },
+    {
+      "position": 7,
       "teamId": 8281415,
       "teamName": "5. Notorious D.I.G. (Lexi A.)",
       "gamesPlayed": 3,
@@ -63,22 +73,12 @@
       "points": 1
     },
     {
-      "position": 7,
+      "position": 8,
       "teamId": 8280905,
       "teamName": "4. Just The Tips (Allyson D.)",
-      "gamesPlayed": 2,
+      "gamesPlayed": 3,
       "wins": 0,
-      "losses": 2,
-      "ties": 0,
-      "points": 0
-    },
-    {
-      "position": 8,
-      "teamId": 8272392,
-      "teamName": "7. Sandy Patch Kids (Curtis J.)",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "points": 0
     }

@@ -98,9 +98,9 @@
           "endDate": null,
           "level": null,
           "move": null,
-          "position": 8,
+          "position": 6,
           "teamCount": 8,
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "ties": 0
         }
@@ -140,10 +140,10 @@
           "endDate": null,
           "level": null,
           "move": null,
-          "position": 7,
+          "position": 8,
           "teamCount": 8,
           "wins": 0,
-          "losses": 2,
+          "losses": 3,
           "ties": 0
         }
       ]
@@ -161,7 +161,7 @@
           "endDate": null,
           "level": null,
           "move": null,
-          "position": 6,
+          "position": 7,
           "teamCount": 8,
           "wins": 0,
           "losses": 2,

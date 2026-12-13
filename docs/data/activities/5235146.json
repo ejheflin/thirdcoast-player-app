@@ -234,6 +234,24 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14711410,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8280905,
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8272392,
+          "teamName": "7. Sandy Patch Kids (Curtis J.)",
+          "result": "win",
+          "score": 2
+        }
+      ]
     }
   ]
 }
