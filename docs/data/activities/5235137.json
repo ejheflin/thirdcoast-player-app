@@ -270,6 +270,42 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713159,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8270161,
+          "teamName": "1. Shelby L. and Michael A.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8275577,
+          "teamName": "6. Avery E. and Clayton B.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713164,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8275577,
+          "teamName": "6. Avery E. and Clayton B.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8269622,
+          "teamName": "8. Molly J. and Phil A.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
