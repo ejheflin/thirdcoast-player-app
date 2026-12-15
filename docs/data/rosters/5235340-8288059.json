@@ -4,6 +4,12 @@
   "teamName": "1. Crab (Collin W.)",
   "players": [
     {
+      "userId": 51762192,
+      "firstName": "Caleb",
+      "lastInitial": "C.",
+      "isCaptain": false
+    },
+    {
       "userId": 51263976,
       "firstName": "Collin",
       "lastInitial": "S.",
