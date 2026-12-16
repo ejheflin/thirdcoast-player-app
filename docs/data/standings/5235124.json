@@ -64,16 +64,26 @@
     },
     {
       "position": 7,
-      "teamId": 8271011,
-      "teamName": "9. Taylor B. and Luigi H.",
-      "gamesPlayed": 3,
-      "wins": 0,
-      "losses": 0,
-      "ties": 3,
+      "teamId": 8269754,
+      "teamName": "7. Sarah D. and Matt B.",
+      "gamesPlayed": 4,
+      "wins": 1,
+      "losses": 2,
+      "ties": 1,
       "points": 3
     },
     {
       "position": 8,
+      "teamId": 8271011,
+      "teamName": "9. Taylor B. and Luigi H.",
+      "gamesPlayed": 4,
+      "wins": 0,
+      "losses": 1,
+      "ties": 3,
+      "points": 3
+    },
+    {
+      "position": 9,
       "teamId": 8264710,
       "teamName": "3. Kylee G. and Jacob W.",
       "gamesPlayed": 3,
@@ -83,7 +93,7 @@
       "points": 2
     },
     {
-      "position": 9,
+      "position": 10,
       "teamId": 8271682,
       "teamName": "8. Sarah U. and Ben S.",
       "gamesPlayed": 4,
@@ -91,16 +101,6 @@
       "losses": 2,
       "ties": 2,
       "points": 2
-    },
-    {
-      "position": 10,
-      "teamId": 8269754,
-      "teamName": "7. Sarah D. and Matt B.",
-      "gamesPlayed": 3,
-      "wins": 0,
-      "losses": 2,
-      "ties": 1,
-      "points": 1
     }
   ]
 }
