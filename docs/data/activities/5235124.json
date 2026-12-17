@@ -324,6 +324,42 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14713209,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8275478,
+          "teamName": "1. Michelle C. and Josman R.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8271604,
+          "teamName": "6. Mili V. and Isa T.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14713212,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8275478,
+          "teamName": "1. Michelle C. and Josman R.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8264710,
+          "teamName": "3. Kylee G. and Jacob W.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
