@@ -41,12 +41,6 @@
       "Thursday Coed 2s A Mini League",
       null,
       "LIVE"
-    ],
-    [
-      5221493,
-      "Wednesday Mens 2s AA Mini League",
-      null,
-      "LIVE"
     ]
   ],
   "teams": [
@@ -361,78 +355,6 @@
       8271682,
       "8. Sarah U. and Ben S.",
       1
-    ],
-    [
-      7,
-      8240542,
-      "4. Michael G. and Daniel A.",
-      1
-    ],
-    [
-      7,
-      8243715,
-      "2. Dreco S. and Harrison S.",
-      1
-    ],
-    [
-      7,
-      8243033,
-      "7. Riley W. and Jacob W.",
-      1
-    ],
-    [
-      7,
-      8245676,
-      "5. Blake C. and Leo Y.",
-      1
-    ],
-    [
-      7,
-      8241620,
-      "9. Gordon P. and Harley G.",
-      1
-    ],
-    [
-      7,
-      8240909,
-      "3. Eric W. and Brandon W.",
-      1
-    ],
-    [
-      7,
-      8243650,
-      "6. Rus A. and Ryan S.",
-      1
-    ],
-    [
-      7,
-      8245343,
-      "12. Zach P. and Luke S.",
-      1
-    ],
-    [
-      7,
-      8241030,
-      "10. Jason O. and Dom W.",
-      1
-    ],
-    [
-      7,
-      8241711,
-      "1. Dane R. and Carson S.",
-      1
-    ],
-    [
-      7,
-      8245448,
-      "8. Gary C. and Chris H.",
-      1
-    ],
-    [
-      7,
-      8245277,
-      "11. Nate G. and Zach B.",
-      1
     ]
   ],
   "people": [
@@ -450,7 +372,7 @@
       5,
       8271430,
       "4. Elaine L. and Eric W.",
-      2
+      1
     ],
     [
       14589721,
@@ -549,30 +471,6 @@
       1
     ],
     [
-      14737468,
-      "Ruslan",
-      7,
-      8243650,
-      "6. Rus A. and Ryan S.",
-      1
-    ],
-    [
-      14758468,
-      "Blake",
-      7,
-      8245676,
-      "5. Blake C. and Leo Y.",
-      1
-    ],
-    [
-      14759020,
-      "Michael",
-      7,
-      8240542,
-      "4. Michael G. and Daniel A.",
-      1
-    ],
-    [
       14760175,
       "Tiffany",
       5,
@@ -586,14 +484,6 @@
       2,
       8275909,
       "3. Helen L. and George C.",
-      1
-    ],
-    [
-      14798164,
-      "Zach",
-      7,
-      8245343,
-      "12. Zach P. and Luke S.",
       1
     ],
     [
@@ -621,22 +511,6 @@
       1
     ],
     [
-      14965486,
-      "Chris",
-      7,
-      8245448,
-      "8. Gary C. and Chris H.",
-      1
-    ],
-    [
-      15283918,
-      "Daniel",
-      7,
-      8240542,
-      "4. Michael G. and Daniel A.",
-      1
-    ],
-    [
       15557857,
       "Andrew",
       5,
@@ -658,14 +532,6 @@
       4,
       8272392,
       "7. Sandy Patch Kids (Curtis J.)",
-      1
-    ],
-    [
-      17291476,
-      "Riley",
-      7,
-      8243033,
-      "7. Riley W. and Jacob W.",
       1
     ],
     [
@@ -746,7 +612,7 @@
       3,
       8286778,
       "1. Denise H. and Gary C.",
-      2
+      1
     ],
     [
       23555404,
@@ -762,7 +628,7 @@
       2,
       8276474,
       "4. Emily R. and Dreco S.",
-      2
+      1
     ],
     [
       25389682,
@@ -770,14 +636,6 @@
       4,
       8266849,
       "3. Injured Reserve!! (Joe R.)",
-      1
-    ],
-    [
-      27881085,
-      "Ryan",
-      7,
-      8243650,
-      "6. Rus A. and Ryan S.",
       1
     ],
     [
@@ -834,7 +692,7 @@
       6,
       8264710,
       "3. Kylee G. and Jacob W.",
-      2
+      1
     ],
     [
       35491195,
@@ -861,14 +719,6 @@
       1
     ],
     [
-      38366792,
-      "Dominick",
-      7,
-      8241030,
-      "10. Jason O. and Dom W.",
-      1
-    ],
-    [
       39155898,
       "Jeffrey",
       5,
@@ -882,7 +732,7 @@
       3,
       8276706,
       "4. Jenny S. and Nate G.",
-      2
+      1
     ],
     [
       39325206,
@@ -957,14 +807,6 @@
       2
     ],
     [
-      45440198,
-      "Harley",
-      7,
-      8241620,
-      "9. Gordon P. and Harley G.",
-      1
-    ],
-    [
       45443780,
       "Michael",
       5,
@@ -986,7 +828,7 @@
       2,
       8268207,
       "5. Olivia E. and Jason O.",
-      3
+      2
     ],
     [
       45942289,
@@ -1069,22 +911,6 @@
       1
     ],
     [
-      47949118,
-      "Zachary",
-      7,
-      8245277,
-      "11. Nate G. and Zach B.",
-      1
-    ],
-    [
-      48952483,
-      "Luke",
-      7,
-      8245343,
-      "12. Zach P. and Luke S.",
-      1
-    ],
-    [
       49365824,
       "Jolene",
       5,
@@ -1093,27 +919,11 @@
       1
     ],
     [
-      49383197,
-      "Harrison",
-      7,
-      8243715,
-      "2. Dreco S. and Harrison S.",
-      1
-    ],
-    [
       49426556,
       "Bethani",
       4,
       8266849,
       "3. Injured Reserve!! (Joe R.)",
-      1
-    ],
-    [
-      49818955,
-      "Gordon",
-      7,
-      8241620,
-      "9. Gordon P. and Harley G.",
       1
     ],
     [
@@ -1226,7 +1036,7 @@
       6,
       8261226,
       "5. Mary K. and Dane R.",
-      2
+      1
     ],
     [
       53615950,
@@ -1322,7 +1132,7 @@
       2,
       8271660,
       "8. Taylor P. and Carson S.",
-      3
+      2
     ],
     [
       57693595,
@@ -1338,14 +1148,6 @@
       2,
       8271660,
       "8. Taylor P. and Carson S.",
-      1
-    ],
-    [
-      57815430,
-      "Brandon",
-      7,
-      8240909,
-      "3. Eric W. and Brandon W.",
       1
     ],
     [
