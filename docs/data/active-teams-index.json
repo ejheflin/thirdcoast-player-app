@@ -158,6 +158,12 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8271604,
+    "teamName": "6. Mili V. and Isa T."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8261226,
     "teamName": "5. Mary K. and Dane R."
   },
@@ -176,20 +182,14 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8271604,
-    "teamName": "6. Mili V. and Isa T."
+    "teamId": 8271011,
+    "teamName": "9. Taylor B. and Luigi H."
   },
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8269754,
     "teamName": "7. Sarah D. and Matt B."
-  },
-  {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8271011,
-    "teamName": "9. Taylor B. and Luigi H."
   },
   {
     "programId": 5235124,
@@ -230,6 +230,12 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8275577,
+    "teamName": "6. Avery E. and Clayton B."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8268970,
     "teamName": "5. Jo P. and Bill S."
   },
@@ -242,20 +248,14 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8275577,
-    "teamName": "6. Avery E. and Clayton B."
+    "teamId": 8271553,
+    "teamName": "9. Tiffany S. and Carson S."
   },
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8275639,
     "teamName": "7. Kaegan W. and Jon N."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8271553,
-    "teamName": "9. Tiffany S. and Carson S."
   },
   {
     "programId": 5235137,
@@ -272,14 +272,14 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8261516,
-    "teamName": "2. Ho Ho Hold My Beer (Annie H.)"
+    "teamId": 8266849,
+    "teamName": "3. Injured Reserve!! (Joe R.)"
   },
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8266849,
-    "teamName": "3. Injured Reserve!! (Joe R.)"
+    "teamId": 8261516,
+    "teamName": "2. Ho Ho Hold My Beer (Annie H.)"
   },
   {
     "programId": 5235146,
@@ -302,13 +302,13 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8281415,
-    "teamName": "5. Notorious D.I.G. (Lexi A.)"
+    "teamId": 8280905,
+    "teamName": "4. Just The Tips (Allyson D.)"
   },
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8280905,
-    "teamName": "4. Just The Tips (Allyson D.)"
+    "teamId": 8281415,
+    "teamName": "5. Notorious D.I.G. (Lexi A.)"
   }
 ]

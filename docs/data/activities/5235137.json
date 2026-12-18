@@ -306,6 +306,42 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713169,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8262261,
+          "teamName": "2. Ali M. and Andrew B.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8275577,
+          "teamName": "6. Avery E. and Clayton B.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14713174,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8275577,
+          "teamName": "6. Avery E. and Clayton B.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271553,
+          "teamName": "9. Tiffany S. and Carson S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }

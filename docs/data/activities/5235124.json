@@ -360,6 +360,42 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713219,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8276633,
+          "teamName": "2. Holli D. and Matt G.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8271604,
+          "teamName": "6. Mili V. and Isa T.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14713224,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8271604,
+          "teamName": "6. Mili V. and Isa T.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271011,
+          "teamName": "9. Taylor B. and Luigi H.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }

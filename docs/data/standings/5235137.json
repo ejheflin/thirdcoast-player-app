@@ -26,11 +26,11 @@
       "position": 3,
       "teamId": 8262261,
       "teamName": "2. Ali M. and Andrew B.",
-      "gamesPlayed": 4,
-      "wins": 1,
+      "gamesPlayed": 5,
+      "wins": 2,
       "losses": 1,
       "ties": 2,
-      "points": 4
+      "points": 6
     },
     {
       "position": 4,
@@ -44,6 +44,16 @@
     },
     {
       "position": 5,
+      "teamId": 8275577,
+      "teamName": "6. Avery E. and Clayton B.",
+      "gamesPlayed": 6,
+      "wins": 0,
+      "losses": 2,
+      "ties": 4,
+      "points": 4
+    },
+    {
+      "position": 6,
       "teamId": 8268970,
       "teamName": "5. Jo P. and Bill S.",
       "gamesPlayed": 4,
@@ -53,7 +63,7 @@
       "points": 3
     },
     {
-      "position": 6,
+      "position": 7,
       "teamId": 8269699,
       "teamName": "3. Danielle F. and Jeff S.",
       "gamesPlayed": 3,
@@ -63,9 +73,9 @@
       "points": 3
     },
     {
-      "position": 7,
-      "teamId": 8275577,
-      "teamName": "6. Avery E. and Clayton B.",
+      "position": 8,
+      "teamId": 8271553,
+      "teamName": "9. Tiffany S. and Carson S.",
       "gamesPlayed": 4,
       "wins": 0,
       "losses": 1,
@@ -73,22 +83,12 @@
       "points": 3
     },
     {
-      "position": 8,
+      "position": 9,
       "teamId": 8275639,
       "teamName": "7. Kaegan W. and Jon N.",
       "gamesPlayed": 2,
       "wins": 0,
       "losses": 0,
-      "ties": 2,
-      "points": 2
-    },
-    {
-      "position": 9,
-      "teamId": 8271553,
-      "teamName": "9. Tiffany S. and Carson S.",
-      "gamesPlayed": 3,
-      "wins": 0,
-      "losses": 1,
       "ties": 2,
       "points": 2
     },

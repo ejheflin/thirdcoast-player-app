@@ -252,6 +252,42 @@
           "score": 2
         }
       ]
+    },
+    {
+      "activityId": 14711411,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8266849,
+          "teamName": "3. Injured Reserve!! (Joe R.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8280905,
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14711413,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8280905,
+          "teamName": "4. Just The Tips (Allyson D.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8281415,
+          "teamName": "5. Notorious D.I.G. (Lexi A.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
     }
   ]
 }
