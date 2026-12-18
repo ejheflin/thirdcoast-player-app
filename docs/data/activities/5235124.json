@@ -468,6 +468,42 @@
           "score": 2
         }
       ]
+    },
+    {
+      "activityId": 14713225,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8275478,
+          "teamName": "1. Michelle C. and Josman R.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8261226,
+          "teamName": "5. Mary K. and Dane R.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14713227,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8275478,
+          "teamName": "1. Michelle C. and Josman R.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8276462,
+          "teamName": "4. Madison P. and Kumar R.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }

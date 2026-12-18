@@ -4,6 +4,16 @@
   "rows": [
     {
       "position": 1,
+      "teamId": 8275478,
+      "teamName": "1. Michelle C. and Josman R.",
+      "gamesPlayed": 6,
+      "wins": 3,
+      "losses": 0,
+      "ties": 3,
+      "points": 9
+    },
+    {
+      "position": 2,
       "teamId": 8269754,
       "teamName": "7. Sarah D. and Matt B.",
       "gamesPlayed": 6,
@@ -13,42 +23,32 @@
       "points": 7
     },
     {
-      "position": 2,
-      "teamId": 8276633,
-      "teamName": "2. Holli D. and Matt G.",
-      "gamesPlayed": 5,
-      "wins": 2,
-      "losses": 1,
-      "ties": 2,
-      "points": 6
-    },
-    {
       "position": 3,
-      "teamId": 8275478,
-      "teamName": "1. Michelle C. and Josman R.",
-      "gamesPlayed": 4,
-      "wins": 2,
+      "teamId": 8276462,
+      "teamName": "4. Madison P. and Kumar R.",
+      "gamesPlayed": 6,
+      "wins": 1,
       "losses": 0,
-      "ties": 2,
-      "points": 6
+      "ties": 5,
+      "points": 7
     },
     {
       "position": 4,
-      "teamId": 8276462,
-      "teamName": "4. Madison P. and Kumar R.",
-      "gamesPlayed": 5,
-      "wins": 1,
-      "losses": 0,
-      "ties": 4,
-      "points": 6
-    },
-    {
-      "position": 5,
       "teamId": 8271604,
       "teamName": "6. Mili V. and Isa T.",
       "gamesPlayed": 6,
       "wins": 2,
       "losses": 2,
+      "ties": 2,
+      "points": 6
+    },
+    {
+      "position": 5,
+      "teamId": 8276633,
+      "teamName": "2. Holli D. and Matt G.",
+      "gamesPlayed": 5,
+      "wins": 2,
+      "losses": 1,
       "ties": 2,
       "points": 6
     },
@@ -66,9 +66,9 @@
       "position": 7,
       "teamId": 8261226,
       "teamName": "5. Mary K. and Dane R.",
-      "gamesPlayed": 5,
+      "gamesPlayed": 6,
       "wins": 2,
-      "losses": 2,
+      "losses": 3,
       "ties": 1,
       "points": 5
     },

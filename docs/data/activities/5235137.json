@@ -414,6 +414,78 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14713175,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8270161,
+          "teamName": "1. Shelby L. and Michael A.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8268970,
+          "teamName": "5. Jo P. and Bill S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713176,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8271430,
+          "teamName": "4. Elaine L. and Eric W.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8269622,
+          "teamName": "8. Molly J. and Phil A.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14713177,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8270161,
+          "teamName": "1. Shelby L. and Michael A.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271430,
+          "teamName": "4. Elaine L. and Eric W.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713178,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8268970,
+          "teamName": "5. Jo P. and Bill S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8269622,
+          "teamName": "8. Molly J. and Phil A.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
