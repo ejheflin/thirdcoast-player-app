@@ -146,6 +146,12 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8269754,
+    "teamName": "7. Sarah D. and Matt B."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8276633,
     "teamName": "2. Holli D. and Matt G."
   },
@@ -158,20 +164,26 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
+    "teamId": 8276462,
+    "teamName": "4. Madison P. and Kumar R."
+  },
+  {
+    "programId": 5235124,
+    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8271604,
     "teamName": "6. Mili V. and Isa T."
   },
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8261226,
-    "teamName": "5. Mary K. and Dane R."
+    "teamId": 8271682,
+    "teamName": "8. Sarah U. and Ben S."
   },
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8276462,
-    "teamName": "4. Madison P. and Kumar R."
+    "teamId": 8261226,
+    "teamName": "5. Mary K. and Dane R."
   },
   {
     "programId": 5235124,
@@ -188,20 +200,8 @@
   {
     "programId": 5235124,
     "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8269754,
-    "teamName": "7. Sarah D. and Matt B."
-  },
-  {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
     "teamId": 8264710,
     "teamName": "3. Kylee G. and Jacob W."
-  },
-  {
-    "programId": 5235124,
-    "programName": "Thursday Coed 2s A Mini League",
-    "teamId": 8271682,
-    "teamName": "8. Sarah U. and Ben S."
   },
   {
     "programId": 5235137,
@@ -212,14 +212,20 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8262261,
+    "teamName": "2. Ali M. and Andrew B."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8269622,
     "teamName": "8. Molly J. and Phil A."
   },
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8262261,
-    "teamName": "2. Ali M. and Andrew B."
+    "teamId": 8269699,
+    "teamName": "3. Danielle F. and Jeff S."
   },
   {
     "programId": 5235137,
@@ -236,20 +242,14 @@
   {
     "programId": 5235137,
     "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8268970,
-    "teamName": "5. Jo P. and Bill S."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
-    "teamId": 8269699,
-    "teamName": "3. Danielle F. and Jeff S."
-  },
-  {
-    "programId": 5235137,
-    "programName": "Thursday Coed 2s AA Mini League",
     "teamId": 8271553,
     "teamName": "9. Tiffany S. and Carson S."
+  },
+  {
+    "programId": 5235137,
+    "programName": "Thursday Coed 2s AA Mini League",
+    "teamId": 8268970,
+    "teamName": "5. Jo P. and Bill S."
   },
   {
     "programId": 5235137,
@@ -290,14 +290,14 @@
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8277066,
-    "teamName": "6. Positivity (Donald P.)"
+    "teamId": 8272392,
+    "teamName": "7. Sandy Patch Kids (Curtis J.)"
   },
   {
     "programId": 5235146,
     "programName": "Thursday Coed 4s B Mini League",
-    "teamId": 8272392,
-    "teamName": "7. Sandy Patch Kids (Curtis J.)"
+    "teamId": 8277066,
+    "teamName": "6. Positivity (Donald P.)"
   },
   {
     "programId": 5235146,

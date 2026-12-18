@@ -342,6 +342,78 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713170,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8269699,
+          "teamName": "3. Danielle F. and Jeff S.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271553,
+          "teamName": "9. Tiffany S. and Carson S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713171,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8275639,
+          "teamName": "7. Kaegan W. and Jon N.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8261091,
+          "teamName": "10. Viktoriya I. and John S.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14713172,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8262261,
+          "teamName": "2. Ali M. and Andrew B.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8261091,
+          "teamName": "10. Viktoriya I. and John S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713173,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8269699,
+          "teamName": "3. Danielle F. and Jeff S.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8275639,
+          "teamName": "7. Kaegan W. and Jon N.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
     }
   ]
 }

@@ -6,14 +6,24 @@
       "position": 1,
       "teamId": 8261091,
       "teamName": "10. Viktoriya I. and John S.",
-      "gamesPlayed": 4,
-      "wins": 2,
+      "gamesPlayed": 6,
+      "wins": 3,
       "losses": 0,
-      "ties": 2,
-      "points": 6
+      "ties": 3,
+      "points": 9
     },
     {
       "position": 2,
+      "teamId": 8262261,
+      "teamName": "2. Ali M. and Andrew B.",
+      "gamesPlayed": 6,
+      "wins": 2,
+      "losses": 1,
+      "ties": 3,
+      "points": 7
+    },
+    {
+      "position": 3,
       "teamId": 8269622,
       "teamName": "8. Molly J. and Phil A.",
       "gamesPlayed": 4,
@@ -23,17 +33,17 @@
       "points": 6
     },
     {
-      "position": 3,
-      "teamId": 8262261,
-      "teamName": "2. Ali M. and Andrew B.",
+      "position": 4,
+      "teamId": 8269699,
+      "teamName": "3. Danielle F. and Jeff S.",
       "gamesPlayed": 5,
-      "wins": 2,
-      "losses": 1,
-      "ties": 2,
+      "wins": 1,
+      "losses": 0,
+      "ties": 4,
       "points": 6
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 8271430,
       "teamName": "4. Elaine L. and Eric W.",
       "gamesPlayed": 4,
@@ -43,7 +53,7 @@
       "points": 4
     },
     {
-      "position": 5,
+      "position": 6,
       "teamId": 8275577,
       "teamName": "6. Avery E. and Clayton B.",
       "gamesPlayed": 6,
@@ -53,29 +63,19 @@
       "points": 4
     },
     {
-      "position": 6,
-      "teamId": 8268970,
-      "teamName": "5. Jo P. and Bill S.",
-      "gamesPlayed": 4,
+      "position": 7,
+      "teamId": 8271553,
+      "teamName": "9. Tiffany S. and Carson S.",
+      "gamesPlayed": 5,
       "wins": 0,
       "losses": 1,
-      "ties": 3,
-      "points": 3
-    },
-    {
-      "position": 7,
-      "teamId": 8269699,
-      "teamName": "3. Danielle F. and Jeff S.",
-      "gamesPlayed": 3,
-      "wins": 0,
-      "losses": 0,
-      "ties": 3,
-      "points": 3
+      "ties": 4,
+      "points": 4
     },
     {
       "position": 8,
-      "teamId": 8271553,
-      "teamName": "9. Tiffany S. and Carson S.",
+      "teamId": 8268970,
+      "teamName": "5. Jo P. and Bill S.",
       "gamesPlayed": 4,
       "wins": 0,
       "losses": 1,
@@ -86,9 +86,9 @@
       "position": 9,
       "teamId": 8275639,
       "teamName": "7. Kaegan W. and Jon N.",
-      "gamesPlayed": 2,
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 0,
+      "losses": 2,
       "ties": 2,
       "points": 2
     },

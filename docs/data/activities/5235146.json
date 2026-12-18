@@ -288,6 +288,60 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14711415,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8272392,
+          "teamName": "7. Sandy Patch Kids (Curtis J.)",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8261332,
+          "teamName": "8. The Noel-It-Alls (Sarah F.)",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14711416,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8263514,
+          "teamName": "1. Charlie’s Angels (Jason O.)",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8261516,
+          "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14711417,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8263514,
+          "teamName": "1. Charlie’s Angels (Jason O.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8261332,
+          "teamName": "8. The Noel-It-Alls (Sarah F.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
     }
   ]
 }

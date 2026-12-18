@@ -396,6 +396,78 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14713221,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8269754,
+          "teamName": "7. Sarah D. and Matt B.",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8262804,
+          "teamName": "10. Vanessa S. and Rudy D.",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14713223,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8264710,
+          "teamName": "3. Kylee G. and Jacob W.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8269754,
+          "teamName": "7. Sarah D. and Matt B.",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14713226,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8276462,
+          "teamName": "4. Madison P. and Kumar R.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271682,
+          "teamName": "8. Sarah U. and Ben S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14713228,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8261226,
+          "teamName": "5. Mary K. and Dane R.",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8271682,
+          "teamName": "8. Sarah U. and Ben S.",
+          "result": "win",
+          "score": 2
+        }
+      ]
     }
   ]
 }
