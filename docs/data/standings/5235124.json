@@ -14,6 +14,16 @@
     },
     {
       "position": 2,
+      "teamId": 8276633,
+      "teamName": "2. Holli D. and Matt G.",
+      "gamesPlayed": 6,
+      "wins": 3,
+      "losses": 1,
+      "ties": 2,
+      "points": 8
+    },
+    {
+      "position": 3,
       "teamId": 8269754,
       "teamName": "7. Sarah D. and Matt B.",
       "gamesPlayed": 6,
@@ -23,7 +33,7 @@
       "points": 7
     },
     {
-      "position": 3,
+      "position": 4,
       "teamId": 8276462,
       "teamName": "4. Madison P. and Kumar R.",
       "gamesPlayed": 6,
@@ -33,22 +43,12 @@
       "points": 7
     },
     {
-      "position": 4,
+      "position": 5,
       "teamId": 8271604,
       "teamName": "6. Mili V. and Isa T.",
       "gamesPlayed": 6,
       "wins": 2,
       "losses": 2,
-      "ties": 2,
-      "points": 6
-    },
-    {
-      "position": 5,
-      "teamId": 8276633,
-      "teamName": "2. Holli D. and Matt G.",
-      "gamesPlayed": 5,
-      "wins": 2,
-      "losses": 1,
       "ties": 2,
       "points": 6
     },
@@ -76,9 +76,9 @@
       "position": 8,
       "teamId": 8262804,
       "teamName": "10. Vanessa S. and Rudy D.",
-      "gamesPlayed": 5,
+      "gamesPlayed": 6,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "ties": 4,
       "points": 4
     },
