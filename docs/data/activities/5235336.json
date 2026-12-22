@@ -180,6 +180,24 @@
           "score": 1
         }
       ]
+    },
+    {
+      "activityId": 14734067,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8287102,
+          "teamName": "2. Ebonie B. and Jose C.",
+          "result": "win",
+          "score": 21
+        },
+        {
+          "teamId": 8279216,
+          "teamName": "10. Vanessa M. and Miguel M.",
+          "result": "loss",
+          "score": 15
+        }
+      ]
     }
   ]
 }
