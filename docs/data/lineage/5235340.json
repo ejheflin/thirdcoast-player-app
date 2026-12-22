@@ -16,7 +16,7 @@
           "move": null,
           "position": 1,
           "teamCount": 6,
-          "wins": 1,
+          "wins": 3,
           "losses": 0,
           "ties": 1
         }
@@ -38,8 +38,8 @@
           "position": 6,
           "teamCount": 6,
           "wins": 0,
-          "losses": 2,
-          "ties": 0
+          "losses": 3,
+          "ties": 1
         }
       ]
     },
@@ -56,10 +56,10 @@
           "endDate": null,
           "level": null,
           "move": null,
-          "position": 2,
+          "position": 4,
           "teamCount": 6,
           "wins": 1,
-          "losses": 0,
+          "losses": 1,
           "ties": 1
         }
       ]
@@ -77,11 +77,11 @@
           "endDate": null,
           "level": null,
           "move": null,
-          "position": 4,
+          "position": 2,
           "teamCount": 6,
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
-          "ties": 1
+          "ties": 3
         }
       ]
     },
@@ -101,8 +101,8 @@
           "position": 5,
           "teamCount": 6,
           "wins": 0,
-          "losses": 0,
-          "ties": 1
+          "losses": 1,
+          "ties": 2
         }
       ]
     },
@@ -121,8 +121,8 @@
           "move": null,
           "position": 3,
           "teamCount": 6,
-          "wins": 0,
-          "losses": 0,
+          "wins": 1,
+          "losses": 1,
           "ties": 2
         }
       ]

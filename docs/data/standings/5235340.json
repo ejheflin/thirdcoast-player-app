@@ -6,61 +6,61 @@
       "position": 1,
       "teamId": 8263919,
       "teamName": "3. May the Spike Be With You (Ash C.)",
-      "gamesPlayed": 2,
-      "wins": 1,
+      "gamesPlayed": 4,
+      "wins": 3,
       "losses": 0,
       "ties": 1,
-      "points": 3
+      "points": 7
     },
     {
       "position": 2,
-      "teamId": 8270815,
-      "teamName": "5. Respect Your Elders (Heather B.)",
-      "gamesPlayed": 2,
+      "teamId": 8282876,
+      "teamName": "4. Plot Twist Princess (Donald P.)",
+      "gamesPlayed": 4,
       "wins": 1,
       "losses": 0,
-      "ties": 1,
-      "points": 3
+      "ties": 3,
+      "points": 5
     },
     {
       "position": 3,
       "teamId": 8288059,
       "teamName": "1. Crab (Collin W.)",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 0,
+      "gamesPlayed": 4,
+      "wins": 1,
+      "losses": 1,
       "ties": 2,
-      "points": 2
+      "points": 4
     },
     {
       "position": 4,
-      "teamId": 8282876,
-      "teamName": "4. Plot Twist Princess (Donald P.)",
-      "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 0,
+      "teamId": 8270815,
+      "teamName": "5. Respect Your Elders (Heather B.)",
+      "gamesPlayed": 3,
+      "wins": 1,
+      "losses": 1,
       "ties": 1,
-      "points": 1
+      "points": 3
     },
     {
       "position": 5,
       "teamId": 8286826,
       "teamName": "6. space JAM (Ali F.)",
-      "gamesPlayed": 1,
+      "gamesPlayed": 3,
       "wins": 0,
-      "losses": 0,
-      "ties": 1,
-      "points": 1
+      "losses": 1,
+      "ties": 2,
+      "points": 2
     },
     {
       "position": 6,
       "teamId": 8264323,
       "teamName": "2. Goose Bumps (Daphne D.)",
-      "gamesPlayed": 2,
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 2,
-      "ties": 0,
-      "points": 0
+      "losses": 3,
+      "ties": 1,
+      "points": 1
     }
   ]
 }

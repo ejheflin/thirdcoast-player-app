@@ -14,16 +14,36 @@
     },
     {
       "position": 2,
-      "teamId": 8265651,
-      "teamName": "1. Caroline J. and Mark J.",
-      "gamesPlayed": 3,
-      "wins": 0,
+      "teamId": 8271660,
+      "teamName": "8. Taylor P. and Carson S.",
+      "gamesPlayed": 4,
+      "wins": 1,
       "losses": 0,
       "ties": 3,
-      "points": 3
+      "points": 5
     },
     {
       "position": 3,
+      "teamId": 8271662,
+      "teamName": "6. Sydney Z. and Manny A.",
+      "gamesPlayed": 2,
+      "wins": 2,
+      "losses": 0,
+      "ties": 0,
+      "points": 4
+    },
+    {
+      "position": 4,
+      "teamId": 8265651,
+      "teamName": "1. Caroline J. and Mark J.",
+      "gamesPlayed": 4,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "points": 4
+    },
+    {
+      "position": 5,
       "teamId": 8268207,
       "teamName": "5. Olivia E. and Jason O.",
       "gamesPlayed": 4,
@@ -33,19 +53,9 @@
       "points": 3
     },
     {
-      "position": 4,
-      "teamId": 8271662,
-      "teamName": "6. Sydney Z. and Manny A.",
-      "gamesPlayed": 1,
-      "wins": 1,
-      "losses": 0,
-      "ties": 0,
-      "points": 2
-    },
-    {
-      "position": 5,
-      "teamId": 8271660,
-      "teamName": "8. Taylor P. and Carson S.",
+      "position": 6,
+      "teamId": 8272139,
+      "teamName": "7. Sarah U. and Josman R.",
       "gamesPlayed": 2,
       "wins": 0,
       "losses": 0,
@@ -53,32 +63,22 @@
       "points": 2
     },
     {
-      "position": 6,
-      "teamId": 8272139,
-      "teamName": "7. Sarah U. and Josman R.",
-      "gamesPlayed": 1,
-      "wins": 0,
-      "losses": 0,
-      "ties": 1,
-      "points": 1
-    },
-    {
       "position": 7,
-      "teamId": 8275909,
-      "teamName": "3. Helen L. and George C.",
-      "gamesPlayed": 2,
+      "teamId": 8276474,
+      "teamName": "4. Emily R. and Dreco S.",
+      "gamesPlayed": 3,
       "wins": 0,
       "losses": 1,
-      "ties": 1,
-      "points": 1
+      "ties": 2,
+      "points": 2
     },
     {
       "position": 8,
-      "teamId": 8276474,
-      "teamName": "4. Emily R. and Dreco S.",
-      "gamesPlayed": 2,
+      "teamId": 8275909,
+      "teamName": "3. Helen L. and George C.",
+      "gamesPlayed": 4,
       "wins": 0,
-      "losses": 1,
+      "losses": 3,
       "ties": 1,
       "points": 1
     }

@@ -90,6 +90,114 @@
           "score": 2
         }
       ]
+    },
+    {
+      "activityId": 14735741,
+      "date": "2026-12-07",
+      "teams": [
+        {
+          "teamId": 8282876,
+          "teamName": "4. Plot Twist Princess (Donald P.)",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8286826,
+          "teamName": "6. space JAM (Ali F.)",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
+      "activityId": 14735749,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8282876,
+          "teamName": "4. Plot Twist Princess (Donald P.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8270815,
+          "teamName": "5. Respect Your Elders (Heather B.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14735750,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8288059,
+          "teamName": "1. Crab (Collin W.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8264323,
+          "teamName": "2. Goose Bumps (Daphne D.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14735751,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8263919,
+          "teamName": "3. May the Spike Be With You (Ash C.)",
+          "result": "win",
+          "score": 2
+        },
+        {
+          "teamId": 8286826,
+          "teamName": "6. space JAM (Ali F.)",
+          "result": "loss",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "activityId": 14735752,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8288059,
+          "teamName": "1. Crab (Collin W.)",
+          "result": "loss",
+          "score": 0
+        },
+        {
+          "teamId": 8263919,
+          "teamName": "3. May the Spike Be With You (Ash C.)",
+          "result": "win",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14735753,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8264323,
+          "teamName": "2. Goose Bumps (Daphne D.)",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8282876,
+          "teamName": "4. Plot Twist Princess (Donald P.)",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }
