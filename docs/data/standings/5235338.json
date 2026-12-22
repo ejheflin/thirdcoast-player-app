@@ -6,14 +6,34 @@
       "position": 1,
       "teamId": 8276196,
       "teamName": "2. Ellie B. and Matt G.",
-      "gamesPlayed": 2,
+      "gamesPlayed": 3,
       "wins": 2,
       "losses": 0,
-      "ties": 0,
-      "points": 4
+      "ties": 1,
+      "points": 5
     },
     {
       "position": 2,
+      "teamId": 8265651,
+      "teamName": "1. Caroline J. and Mark J.",
+      "gamesPlayed": 3,
+      "wins": 0,
+      "losses": 0,
+      "ties": 3,
+      "points": 3
+    },
+    {
+      "position": 3,
+      "teamId": 8268207,
+      "teamName": "5. Olivia E. and Jason O.",
+      "gamesPlayed": 4,
+      "wins": 0,
+      "losses": 1,
+      "ties": 3,
+      "points": 3
+    },
+    {
+      "position": 4,
       "teamId": 8271662,
       "teamName": "6. Sydney Z. and Manny A.",
       "gamesPlayed": 1,
@@ -23,7 +43,7 @@
       "points": 2
     },
     {
-      "position": 3,
+      "position": 5,
       "teamId": 8271660,
       "teamName": "8. Taylor P. and Carson S.",
       "gamesPlayed": 2,
@@ -33,32 +53,12 @@
       "points": 2
     },
     {
-      "position": 4,
-      "teamId": 8265651,
-      "teamName": "1. Caroline J. and Mark J.",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 0,
-      "ties": 2,
-      "points": 2
-    },
-    {
-      "position": 5,
+      "position": 6,
       "teamId": 8272139,
       "teamName": "7. Sarah U. and Josman R.",
       "gamesPlayed": 1,
       "wins": 0,
       "losses": 0,
-      "ties": 1,
-      "points": 1
-    },
-    {
-      "position": 6,
-      "teamId": 8268207,
-      "teamName": "5. Olivia E. and Jason O.",
-      "gamesPlayed": 2,
-      "wins": 0,
-      "losses": 1,
       "ties": 1,
       "points": 1
     },
