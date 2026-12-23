@@ -308,6 +308,24 @@
       ]
     },
     {
+      "activityId": 14713168,
+      "date": "2026-12-10",
+      "teams": [
+        {
+          "teamId": 8275639,
+          "teamName": "7. Kaegan W. and Jon N.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8271553,
+          "teamName": "9. Tiffany S. and Carson S.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
       "activityId": 14713169,
       "date": "2026-12-17",
       "teams": [
