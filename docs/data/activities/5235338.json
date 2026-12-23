@@ -128,6 +128,24 @@
       ]
     },
     {
+      "activityId": 14733980,
+      "date": "2026-12-07",
+      "teams": [
+        {
+          "teamId": 8271662,
+          "teamName": "6. Sydney Z. and Manny A.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8272139,
+          "teamName": "7. Sarah U. and Josman R.",
+          "result": "draw",
+          "score": 1
+        }
+      ]
+    },
+    {
       "activityId": 14733989,
       "date": "2026-12-21",
       "teams": [
@@ -232,6 +250,24 @@
           "teamName": "8. Taylor P. and Carson S.",
           "result": "win",
           "score": 2
+        }
+      ]
+    },
+    {
+      "activityId": 14733990,
+      "date": "2026-12-21",
+      "teams": [
+        {
+          "teamId": 8276196,
+          "teamName": "2. Ellie B. and Matt G.",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8272139,
+          "teamName": "7. Sarah U. and Josman R.",
+          "result": "draw",
+          "score": 1
         }
       ]
     }
