@@ -342,6 +342,24 @@
           "score": 0
         }
       ]
+    },
+    {
+      "activityId": 14711418,
+      "date": "2026-12-17",
+      "teams": [
+        {
+          "teamId": 8261516,
+          "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+          "result": "draw",
+          "score": 1
+        },
+        {
+          "teamId": 8272392,
+          "teamName": "7. Sandy Patch Kids (Curtis J.)",
+          "result": "draw",
+          "score": 1
+        }
+      ]
     }
   ]
 }

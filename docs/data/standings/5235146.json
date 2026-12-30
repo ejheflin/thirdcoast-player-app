@@ -14,22 +14,22 @@
     },
     {
       "position": 2,
+      "teamId": 8261516,
+      "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
+      "gamesPlayed": 6,
+      "wins": 2,
+      "losses": 0,
+      "ties": 4,
+      "points": 8
+    },
+    {
+      "position": 3,
       "teamId": 8266849,
       "teamName": "3. Injured Reserve!! (Joe R.)",
       "gamesPlayed": 5,
       "wins": 3,
       "losses": 1,
       "ties": 1,
-      "points": 7
-    },
-    {
-      "position": 3,
-      "teamId": 8261516,
-      "teamName": "2. Ho Ho Hold My Beer (Annie H.)",
-      "gamesPlayed": 5,
-      "wins": 2,
-      "losses": 0,
-      "ties": 3,
       "points": 7
     },
     {
@@ -46,11 +46,11 @@
       "position": 5,
       "teamId": 8272392,
       "teamName": "7. Sandy Patch Kids (Curtis J.)",
-      "gamesPlayed": 4,
+      "gamesPlayed": 5,
       "wins": 1,
       "losses": 2,
-      "ties": 1,
-      "points": 3
+      "ties": 2,
+      "points": 4
     },
     {
       "position": 6,
